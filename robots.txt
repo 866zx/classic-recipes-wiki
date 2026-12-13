@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://866zx.github.io/classic-recipes-wiki/sitemap.xml
