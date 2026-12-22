@@ -1,6 +1,6 @@
 # 正宗家常菜谱步骤与热门小说百科解析库
 
-> 精选零失败家常菜做法配料比例、减脂食谱，以及热门玄幻仙侠小说境界划分与文化科普词条。（自动同步更新于 **2026-12-22**）
+> 精选零失败家常菜做法配料比例、减脂食谱，以及热门玄幻仙侠小说境界划分与文化科普词条。（自动同步更新于 **2026-12-23**）
 
 - 在线网页版直达：**[https://866zx.github.io/classic-recipes-wiki/](https://866zx.github.io/classic-recipes-wiki/)**
 - 最新收录与新站导航：**[https://866zx.github.io/classic-recipes-wiki/latest.html](https://866zx.github.io/classic-recipes-wiki/latest.html)**
@@ -8,8 +8,10 @@
 
 ## 精选专题目录
 
+- [以他人之名女主角是谁？揭秘电影《以他人之名》的女主角与创作背景](https://866zx.github.io/classic-recipes-wiki/p-324934.html) — [原文直达](https://nnlubnv.cn/p-133319-E4BBA5E4BB96E4BABAE4B98BE5908DE5A5B3E4B8BBE8A792E698AFE8B081.html)
 - [www.8x.cn 官方正版授权：资深编辑实测 3 大经典菜品的完美复刻方案](https://866zx.github.io/classic-recipes-wiki/p-323979.html) — [原文直达](https://hannikan.cn/p-131412-www8xcn.html)
 - [红烧肉的家常做法与选肉避坑指南](https://866zx.github.io/classic-recipes-wiki/p-323883.html) — [原文直达](https://xjdiwiv.cn/p-131421-8x8xcoE585B3E4BA8EE68891E4BBAC.html)
+- [Carmen Electra花花公子同名特辑：经典视觉与现代审美的重构](https://866zx.github.io/classic-recipes-wiki/p-324785.html) — [原文直达](https://hannikan.cn/p-132974-carmenelectraE88AB1E88AB1E585ACE5AD90.html)
 - [阳光房隔热膜哪个牌子好：避坑指南与核心参数全解析](https://866zx.github.io/classic-recipes-wiki/p-324314.html) — [原文直达](https://shwxgzx.cn/p-131345-E998B3E58589E688BFE99A94E783ADE8869CE593AAE4B8AAE7898CE5AD90E5A5BD.html)
 - [毛驴县令16部观看顺序与红烧肉复刻指南](https://866zx.github.io/classic-recipes-wiki/p-324072.html) — [原文直达](https://xdassum.cn/p-131382-E6AF9BE9A9B4E58EBFE4BBA416E983A8E8A782E79C8BE9A1BAE5BA8F.html)
 - [《毛驴县令之你我他》：古装喜剧的创新尝试与市场表现深度解析](https://866zx.github.io/classic-recipes-wiki/p-323838.html) — [原文直达](https://ldijz.cn/p-131376-E6AF9BE9A9B4E58EBFE4BBA4E4B98BE4BDA0E68891E4BB96.html)
@@ -46,8 +48,6 @@
 - [《这一秒过火结局是什么意思》解析：网络热梗背后的真实来源与解读](https://866zx.github.io/classic-recipes-wiki/p-315440.html) — [原文直达](https://nnlubnv.cn/p-124104-E8BF99E4B880E7A792E8BF87E781ABE7BB93E5B180E698AFE4BB80E4B988E6848FE6809D.html)
 - [免费小说大全怎么选：四类平台对比与适用人群](https://866zx.github.io/classic-recipes-wiki/p-285382.html) — [原文直达](http://baike.ucibwv.cn/p-92823-f2-E5858DE8B4B9E5B08FE8AFB4E5A4A7E585A8E6808EE4B988E98089.html)
 - [免费小说大全推荐：番茄七猫等主流平台怎么选](https://866zx.github.io/classic-recipes-wiki/p-285380.html) — [原文直达](http://baike.ucibwv.cn/p-92823-f0-E5858DE8B4B9E5B08FE8AFB4E5A4A7E585A8E68EA8E88D90.html)
-- [免费玄幻小说推荐：口碑作品与常见短板辨别](https://866zx.github.io/classic-recipes-wiki/p-284864.html) — [原文直达](http://baike.vtvvkd.cn/p-92825-f2-E5858DE8B4B9E78E84E5B9BBE5B08FE8AFB4E68EA8E88D90.html)
-- [免费玄幻小说详细解析：免费规则与完本挑选标准](https://866zx.github.io/classic-recipes-wiki/p-284863.html) — [原文直达](http://baike.vtvvkd.cn/p-92825-f1-E5858DE8B4B9E78E84E5B9BBE5B08FE8AFB4E8AFA6E7BB86E8A7A3E69E90.html)
 
 ## 全网合作新站与专题索引
 
@@ -71,13 +71,13 @@
 - [如何辨别优质量子纠缠科普与避坑指南](http://baike.pkwtfy.cn/p-92090-f2-E9878FE5AD90E7BAA0E7BCA0E69C80E9809AE4BF97E79A84E79086E8A7A3E68EA8E88D90.html)
 - [沈谧仁式低温慢煮：精准控温下的肉质重塑指南](http://cai.tvxwxq.cn/p-131560-E6B288E8B0A7E4BB81.html)
 - [粉红色穿搭避雷指南：选对色调显白不土气](http://baike.tvxwxq.cn/p-132171-E7B289E7BAA2E889B2.html)
-- [复刻闻一多「最后一次讲演」：川式麻辣兔丁的硬核做法](https://haijunnanke.cn/p-71675-E69C80E5908EE4B880E6ACA1E8AEB2E6BC94.html)
-- [食材氧化失控：从切口到锅气的真实防腐指南](https://haijunnanke.cn/p-70996-E6B0A7E58C96E789A9.html)
-- [为什么「中国气象数据网」的数据爬取常因误判而告吹](https://haijunnanke.cn/p-71664-E4B8ADE59BBDE6B094E8B1A1E695B0E68DAEE7BD91.html)
-- [鬼灭之刃全集完整观看指南：剧集数量、播出顺序与资源避坑](https://cusbbdx.cn/p-130645-E9ACBCE781ADE4B98BE58883E585A8E99B86.html)
-- [极品家丁小说无删减在线观看：完整版与普通版的真实区别与获取渠道](https://bolyoks.cn/p-132374-E69E81E59381E5AEB6E4B881E5B08FE8AFB4E697A0E588A0E5878FE59CA8E7BABFE8A782E79C8B.html)
-- [玄幻小说剧情常见误区：为什么总觉得‘套路化’？](https://bolyoks.cn/p-132368-E78E84E5B9BBE5B08FE8AFB4E589A7E68385.html)
-- [世界十大名著完整版免费阅读指南：正版渠道与避坑实录](https://bolyoks.cn/p-132369-E4B896E7958CE58D81E5A4A7E5908DE89197E5AE8CE695B4E78988E5858DE8B4B9E99885E8AFBB.html)
-- [揭秘江湖情：传统武侠菜的现代误区与真实重构](http://cai.ysaxgb.cn/p-132022-E6B19FE6B996E68385.html)
-- [很很操：从菜市场到餐桌的生死时速与食材真相](https://j2x8rbv.cn/p-132569-E5BE88E5BE88E6938D.html)
-- [午夜两性：经典港片与现代情感的深度解构与食材鉴赏](http://cai.ysaxgb.cn/p-132036-E58D88E5A49CE4B8A4E680A7.html)
+- [九九九热：2023年度国产动作片核心剧情与口碑深度复盘](https://mhsuemh.cn/p-130767-E4B99DE4B99DE4B99DE783AD.html)
+- [真人版葫芦娃：87版与新编对比深度解析与观影指南](https://mhsuemh.cn/p-130768-E79C9FE4BABAE78988E891ABE88AA6E5A883.html)
+- [「美女拉肚子」是病态审美？揭秘肠胃健康与身材管理的真相](https://nnlubnv.cn/p-74407-E7BE8EE5A5B3E68B89E8829AE5AD90.html)
+- [《孤岛飞鹰》与《红海行动》：国产战争片的深度对比分析](https://nnlubnv.cn/p-71902-E5ADA4E5B29BE9A39EE9B9B0.html)
+- [复刻宋雨琦歌曲《FIGHTER》的硬核能量碗](https://vectorization.cn/p-131036-E5AE8BE99BA8E790A6E6AD8CE69BB2.html)
+- [本田车标演变史：从“翼”到“H”的工业美学与误区解析](https://vectorization.cn/p-131033-E69CACE794B0E8BDA6E6A087.html)
+- [以他人之名女主角是谁？揭秘电影《以他人之名》的女主角与创作背景](https://nnlubnv.cn/p-133319-E4BBA5E4BB96E4BABAE4B98BE5908DE5A5B3E4B8BBE8A792E698AFE8B081.html)
+- [包粽子：糯米与叶子的火候博弈，避开这3个塌陷坑](https://qqcqb.cn/p-70237-E58C85E7B2BDE5AD90.html)
+- [欧美日韩国产旅游怎么选？5维度对比避坑指南](https://qqcqb.cn/p-127537-E6ACA7E7BE8EE697A5E99FA9E59BBDE4BAA7E69785E6B8B8.html)
+- [欧美日韩国产区差异：服装供应链实地避坑指南](https://qqcqb.cn/p-127113-E6ACA7E7BE8EE697A5E99FA9E59BBDE4BAA7E58CBA.html)
