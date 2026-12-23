@@ -1,6 +1,6 @@
 # 正宗家常菜谱步骤与热门小说百科解析库
 
-> 精选零失败家常菜做法配料比例、减脂食谱，以及热门玄幻仙侠小说境界划分与文化科普词条。（自动同步更新于 **2026-12-23**）
+> 精选零失败家常菜做法配料比例、减脂食谱，以及热门玄幻仙侠小说境界划分与文化科普词条。（自动同步更新于 **2026-12-24**）
 
 - 在线网页版直达：**[https://866zx.github.io/classic-recipes-wiki/](https://866zx.github.io/classic-recipes-wiki/)**
 - 最新收录与新站导航：**[https://866zx.github.io/classic-recipes-wiki/latest.html](https://866zx.github.io/classic-recipes-wiki/latest.html)**
@@ -71,7 +71,7 @@
 - [中国历史朝代顺序及时间表核心脉络推荐](http://baike.hpikvi.cn/p-107441-f2-E4B8ADE59BBDE58E86E58FB2E69C9DE4BBA3E9A1BAE5BA8FE58F8AE697B6E997B4E8A1A8E68EA8E88D90.html)
 - [佛手瓜怎么做好吃？搞懂含水量才是关键](http://cai.sxntmg.cn/p-138268-E4BD9BE6898BE7939CE6808EE4B988E5819AE5A5BDE59083.html)
 - [SXNTMG百科科普专题首页](http://baike.sxntmg.cn/)
-- [复刻「蛋糕女孩」同款：高颜值奶油卷的精准配方与避坑指南](http://cai.ucibwv.cn/p-138562-E89B8BE7B395E5A5B3E5ADA9.html)
+- [海鲜菇怎么做好吃？避开焯水误区，这步预处理决定成败](http://cai.ucibwv.cn/p-138564-E6B5B7E9B29CE88F87E6808EE4B988E5819AE5A5BDE59083.html)
 - [凡人修仙传极阴结局怎么选：版本差异与观众偏好深度报告](http://baike.ucibwv.cn/p-108755-f2-E587A1E4BABAE4BFAEE4BB99E4BCA0E69E81E998B4E7BB93E5B180E6808EE4B988E98089.html)
 - [VTVVKD家常食谱专题首页](http://cai.vtvvkd.cn/)
 - [VTVVKD百科科普专题首页](http://baike.vtvvkd.cn/)
