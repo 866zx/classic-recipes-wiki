@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Excel 合并单元格批量求和与取消填充 - 正宗家常菜谱步骤与热门小说百科解析库</title>
+<meta name="description" content="面对大小不规则的合并单元格统计各部门总计，千万别一行行手动框选 SUM！选中整列合并总计格输入倒减公式 =SUM(C2:$C$100)-SUM(D3:$D$100) 后按 **Ctrl+Enter** 瞬间全部填完；若要做筛选透视，先取消合并再定位空值一键补齐最治本。">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://866zx.github.io/classic-recipes-wiki/ref-327831.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Excel 合并单元格批量求和与取消填充 - 正宗家常菜谱步骤与热门小说百科解析库">
+<meta property="og:description" content="面对大小不规则的合并单元格统计各部门总计，千万别一行行手动框选 SUM！选中整列合并总计格输入倒减公式 =SUM(C2:$C$100)-SUM(D3:$D$100) 后按 **Ctrl+Enter** 瞬间全部填完；若要做筛选透视，先取消合并再定位空值一键补齐最治本。">
+<meta property="og:url" content="https://866zx.github.io/classic-recipes-wiki/ref-327831.html">
+<meta property="og:site_name" content="正宗家常菜谱步骤与热门小说百科解析库">
+<meta property="article:published_time" content="2026-12-23T18:31:03+08:00">
+<meta property="article:modified_time" content="2026-12-23T18:31:03+08:00">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","headline":"Excel 合并单元格批量求和与取消填充","description":"面对大小不规则的合并单元格统计各部门总计，千万别一行行手动框选 SUM！选中整列合并总计格输入倒减公式 =SUM(C2:$C$100)-SUM(D3:$D$100) 后按 **Ctrl+Enter** 瞬间全部填完；若要做筛选透视，先取消合并再定位空值一键补齐最治本。","inLanguage":"zh-CN","datePublished":"2026-12-23T18:31:03+08:00","dateModified":"2026-12-23T18:31:03+08:00","mainEntityOfPage":"https://866zx.github.io/classic-recipes-wiki/ref-327831.html"},{"@type":"HowTo","name":"Excel 合并单元格批量求和与取消填充","description":"面对大小不规则的合并单元格统计各部门总计，千万别一行行手动框选 SUM！选中整列合并总计格输入倒减公式 =SUM(C2:$C$100)-SUM(D3:$D$100) 后按 **Ctrl+Enter** 瞬间全部填完；若要做筛选透视，先取消合并再定位空值一键补齐最治本。","step":[{"@type":"HowToStep","position":1,"name":"大小不一的合并单元格一键批量求和（假设 C 列明细、D 列为合并求和列，共到 100 行）","text":"大小不一的合并单元格一键批量求和（假设 C 列明细、D 列为合并求和列，共到 100 行）"},{"@type":"HowToStep","position":2,"name":"取消合并单元格并 3 秒把所有空白自动填满上方分类名（数据分析必会）","text":"取消合并单元格并 3 秒把所有空白自动填满上方分类名（数据分析必会）"},{"@type":"HowToStep","position":3,"name":"大小不一合并单元格一键生成连续序号","text":"大小不一合并单元格一键生成连续序号"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"=SUM(C2:$C$100)-SUM(D3:$D$100) 为什么能准确算出每个合并格的和？","acceptedAnswer":{"@type":"Answer","text":"因为 Excel 合并单元格的值只存在该块最顶部那一行（如第 2、5、9 行）。对最底一组，下面 D 列都是空的减 0 得到本组和；往上一组就用“从自己到底部的明细和”减去“下面全部组已算出的和”，自然只剩本组明细和！"}},{"@type":"Question","name":"敲完 Ctrl+Enter 后发现最底一行公式出错或循环引用怎么办？","acceptedAnswer":{"@type":"Answer","text":"核对第二段 SUM 必须从当前合并格**下一行**（如 D2 对应写 D3:$D$100）开始，且 D 列下方不要再有多余总计行混入 $D$100 范围内！"}},{"@type":"Question","name":"WPS 里 Ctrl+G 定位空值快捷键一样吗？","acceptedAnswer":{"@type":"Answer","text":"完全一样！Ctrl+G 弹出定位窗口选“空值”，输入 = 后按向上方向键再 Ctrl+Enter，3 秒搞定上万行合并表清洗。"}}]}]}</script>
+</head>
+<body style="margin:0;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif;background:#fff;color:#111827">
+<main style="max-width:860px;margin:0 auto;padding:24px 16px 48px">
+  <nav style="font-size:13px;color:#6b7280;margin-bottom:12px"><a href="./" style="color:#2563eb;text-decoration:none">正宗家常菜谱步骤与热门小说百科解析库</a> &gt; 结构化速查 &gt; wiki</nav>
+  <h1 style="font-size:24px;line-height:1.35;margin:0 0 10px">Excel 合并单元格批量求和与取消填充</h1>
+  <p style="font-size:14px;color:#1e3a8a;background:#eff6ff;border-left:4px solid #2563eb;padding:12px 14px;border-radius:8px;line-height:1.75"><strong>速查摘要：</strong>面对大小不规则的合并单元格统计各部门总计，千万别一行行手动框选 SUM！选中整列合并总计格输入倒减公式 =SUM(C2:$C$100)-SUM(D3:$D$100) 后按 **Ctrl+Enter** 瞬间全部填完；若要做筛选透视，先取消合并再定位空值一键补齐最治本。</p>
+  <div style="margin:18px 0;padding:14px 16px;background:linear-gradient(135deg,#059669,#10b981);border-radius:10px;color:#fff;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px">
+    <div><strong>阅读主站完整速查手册与实时更新</strong><div style="font-size:12px;opacity:.92">原文权威出处：厂长资源</div></div>
+    <a href="https://qqcqb.cn/ref-excel-merged-cells-sum.html" style="background:#fff;color:#047857;padding:8px 16px;border-radius:999px;font-weight:700;text-decoration:none;font-size:14px">直达主站原文出处 →</a>
+  </div>
+  <section style="margin:18px 0;padding:16px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:10px"><h2 style="font-size:18px;margin:0 0 10px">操作与排查步骤</h2><ol style="margin:0;padding-left:20px;line-height:1.85;color:#1f2937"><li style="margin-bottom:8px"><strong>大小不一的合并单元格一键批量求和（假设 C 列明细、D 列为合并求和列，共到 100 行）</strong>：大小不一的合并单元格一键批量求和（假设 C 列明细、D 列为合并求和列，共到 100 行）</li><li style="margin-bottom:8px"><strong>取消合并单元格并 3 秒把所有空白自动填满上方分类名（数据分析必会）</strong>：取消合并单元格并 3 秒把所有空白自动填满上方分类名（数据分析必会）</li><li style="margin-bottom:8px"><strong>大小不一合并单元格一键生成连续序号</strong>：大小不一合并单元格一键生成连续序号</li></ol></section>
+  
+  <section style="margin:18px 0;padding:14px 16px;background:#fffbeb;border:1px solid #fde68a;border-radius:10px"><h2 style="font-size:16px;margin:0 0 8px;color:#92400e">实用注意事项</h2><ul style="margin:0;padding-left:18px;line-height:1.8;color:#78350f"><li>做汇总展示表时想让标题跨几列居中，请按 Ctrl+1 → 对齐 → 水平对齐选“跨列居中”，视觉效果与合并单元格一模一样，但零副作用！</li><li>记住上面三招的共同快捷键核心：**选中全部目标合并格，敲完公式按 Ctrl+Enter**。</li></ul></section>
+  <section style="margin-top:22px;padding:16px;background:#f9fafb;border-radius:10px"><h2 style="font-size:17px;margin:0 0 10px">常见问答（FAQ）</h2><div style="margin-bottom:10px"><strong>=SUM(C2:$C$100)-SUM(D3:$D$100) 为什么能准确算出每个合并格的和？</strong><p style="margin:4px 0 0;color:#4b5563">因为 Excel 合并单元格的值只存在该块最顶部那一行（如第 2、5、9 行）。对最底一组，下面 D 列都是空的减 0 得到本组和；往上一组就用“从自己到底部的明细和”减去“下面全部组已算出的和”，自然只剩本组明细和！</p></div><div style="margin-bottom:10px"><strong>敲完 Ctrl+Enter 后发现最底一行公式出错或循环引用怎么办？</strong><p style="margin:4px 0 0;color:#4b5563">核对第二段 SUM 必须从当前合并格**下一行**（如 D2 对应写 D3:$D$100）开始，且 D 列下方不要再有多余总计行混入 $D$100 范围内！</p></div><div style="margin-bottom:10px"><strong>WPS 里 Ctrl+G 定位空值快捷键一样吗？</strong><p style="margin:4px 0 0;color:#4b5563">完全一样！Ctrl+G 弹出定位窗口选“空值”，输入 = 后按向上方向键再 Ctrl+Enter，3 秒搞定上万行合并表清洗。</p></div></section>
+  <section style="margin-top:24px"><h2 style="font-size:17px;margin:0 0 10px">更多结构化速查</h2><ul style="padding-left:18px;line-height:1.9"><li><a href="./ref-327830.html" style="color:#2563eb;text-decoration:none">Excel 打印每页自动重复表头标题行</a></li><li><a href="./ref-327829.html" style="color:#2563eb;text-decoration:none">Excel 冻结首行与同时冻结多行多列</a></li><li><a href="./ref-327828.html" style="color:#2563eb;text-decoration:none">UNIQUE + FILTER 动态去重筛选模板</a></li><li><a href="./ref-327827.html" style="color:#2563eb;text-decoration:none">TRANSPOSE 与动态数组行列转置模板</a></li><li><a href="./ref-327826.html" style="color:#2563eb;text-decoration:none">NETWORKDAYS 扣除周末与节假日算工作日</a></li><li><a href="./ref-327825.html" style="color:#2563eb;text-decoration:none">SUBTOTAL 筛选状态下可见行动态求和</a></li></ul></section>
+  <p style="margin-top:26px;font-size:13px;color:#6b7280">原文出处：<a href="https://qqcqb.cn/ref-excel-merged-cells-sum.html" style="color:#2563eb;font-weight:600">Excel 合并单元格批量求和与取消填充（qqcqb.cn）</a> · 发布于 2026-12-23 · 更新于 2026-12-23 · <a href="./latest.html" style="color:#6b7280">更多最新收录</a></p>
+</main>
+</body>
+</html>

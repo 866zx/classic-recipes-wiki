@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Excel 身份证号自动提取生日与性别 - 正宗家常菜谱步骤与热门小说百科解析库</title>
+<meta name="description" content="18 位身份证号第 7~14 位为出生年月日 YYYYMMDD，第 17 位奇数为男、偶数为女；分别配合 MID+TEXT 提真日期、MID+MOD 判性别，一键批量生成员工档案全字段。">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://866zx.github.io/classic-recipes-wiki/ref-327822.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Excel 身份证号自动提取生日与性别 - 正宗家常菜谱步骤与热门小说百科解析库">
+<meta property="og:description" content="18 位身份证号第 7~14 位为出生年月日 YYYYMMDD，第 17 位奇数为男、偶数为女；分别配合 MID+TEXT 提真日期、MID+MOD 判性别，一键批量生成员工档案全字段。">
+<meta property="og:url" content="https://866zx.github.io/classic-recipes-wiki/ref-327822.html">
+<meta property="og:site_name" content="正宗家常菜谱步骤与热门小说百科解析库">
+<meta property="article:published_time" content="2026-12-23T18:31:03+08:00">
+<meta property="article:modified_time" content="2026-12-23T18:31:03+08:00">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","headline":"Excel 身份证号自动提取生日与性别","description":"18 位身份证号第 7~14 位为出生年月日 YYYYMMDD，第 17 位奇数为男、偶数为女；分别配合 MID+TEXT 提真日期、MID+MOD 判性别，一键批量生成员工档案全字段。","inLanguage":"zh-CN","datePublished":"2026-12-23T18:31:03+08:00","dateModified":"2026-12-23T18:31:03+08:00","mainEntityOfPage":"https://866zx.github.io/classic-recipes-wiki/ref-327822.html"},{"@type":"HowTo","name":"Excel 身份证号自动提取生日与性别","description":"18 位身份证号第 7~14 位为出生年月日 YYYYMMDD，第 17 位奇数为男、偶数为女；分别配合 MID+TEXT 提真日期、MID+MOD 判性别，一键批量生成员工档案全字段。","step":[{"@type":"HowToStep","position":1,"name":"提取标准真日期格式出生年月（可直接算年龄）","text":"提取标准真日期格式出生年月（可直接算年龄）"},{"@type":"HowToStep","position":2,"name":"根据第 17 位奇偶精准提取性别（男/女）","text":"根据第 17 位奇偶精准提取性别（男/女）"},{"@type":"HowToStep","position":3,"name":"一步直接由身份证号算出当前实足周岁","text":"一步直接由身份证号算出当前实足周岁"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"--TEXT(...) 前面的两个减号 -- 是什么意思？","acceptedAnswer":{"@type":"Answer","text":"两个负号负负得正，把 TEXT 生成的日期文本 \"1995-08-16\" 强制运算转换为 Excel 真正可计算的日期数值。"}},{"@type":"Question","name":"如果身份证号被 Excel 吃成 3.101E+17 且最后三位已经变 000 还能救回吗？","acceptedAnswer":{"@type":"Answer","text":"一旦保存并关闭了文件，丢失的最后 3 位数字永久不可逆恢复，只能重新从原始业务系统按文本重新导出！"}},{"@type":"Question","name":"如何快速校验整列身份证号是否全部合法 18 位且无重复？","acceptedAnswer":{"@type":"Answer","text":"用 =LEN(TRIM(A2))=18 查长度，再用 =SUMPRODUCT(--($A$2:$A$500=A2))>1 查重复（绝不用 COUNTIF）。"}}]}]}</script>
+</head>
+<body style="margin:0;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif;background:#fff;color:#111827">
+<main style="max-width:860px;margin:0 auto;padding:24px 16px 48px">
+  <nav style="font-size:13px;color:#6b7280;margin-bottom:12px"><a href="./" style="color:#2563eb;text-decoration:none">正宗家常菜谱步骤与热门小说百科解析库</a> &gt; 结构化速查 &gt; wiki</nav>
+  <h1 style="font-size:24px;line-height:1.35;margin:0 0 10px">Excel 身份证号自动提取生日与性别</h1>
+  <p style="font-size:14px;color:#1e3a8a;background:#eff6ff;border-left:4px solid #2563eb;padding:12px 14px;border-radius:8px;line-height:1.75"><strong>速查摘要：</strong>18 位身份证号第 7~14 位为出生年月日 YYYYMMDD，第 17 位奇数为男、偶数为女；分别配合 MID+TEXT 提真日期、MID+MOD 判性别，一键批量生成员工档案全字段。</p>
+  <div style="margin:18px 0;padding:14px 16px;background:linear-gradient(135deg,#059669,#10b981);border-radius:10px;color:#fff;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px">
+    <div><strong>阅读主站完整速查手册与实时更新</strong><div style="font-size:12px;opacity:.92">原文权威出处：厂长资源</div></div>
+    <a href="https://qqcqb.cn/ref-excel-idcard-birth-gender.html" style="background:#fff;color:#047857;padding:8px 16px;border-radius:999px;font-weight:700;text-decoration:none;font-size:14px">直达主站原文出处 →</a>
+  </div>
+  <section style="margin:18px 0;padding:16px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:10px"><h2 style="font-size:18px;margin:0 0 10px">操作与排查步骤</h2><ol style="margin:0;padding-left:20px;line-height:1.85;color:#1f2937"><li style="margin-bottom:8px"><strong>提取标准真日期格式出生年月（可直接算年龄）</strong>：提取标准真日期格式出生年月（可直接算年龄）</li><li style="margin-bottom:8px"><strong>根据第 17 位奇偶精准提取性别（男/女）</strong>：根据第 17 位奇偶精准提取性别（男/女）</li><li style="margin-bottom:8px"><strong>一步直接由身份证号算出当前实足周岁</strong>：一步直接由身份证号算出当前实足周岁</li></ol></section>
+  
+  <section style="margin:18px 0;padding:14px 16px;background:#fffbeb;border:1px solid #fde68a;border-radius:10px"><h2 style="font-size:16px;margin:0 0 8px;color:#92400e">实用注意事项</h2><ul style="margin:0;padding-left:18px;line-height:1.8;color:#78350f"><li>如果提取生日后单元格显示类似 34927 的五位数字，别慌！那是 Excel 内部真日期序列号，选中该列在“开始→数字格式”改成“短日期”立刻变 1995-08-16。</li><li>对外发脱敏表时可用 =REPLACE(A2,7,8,&quot;********&quot;) 一秒隐藏身份证中间 8 位出生日期。</li></ul></section>
+  <section style="margin-top:22px;padding:16px;background:#f9fafb;border-radius:10px"><h2 style="font-size:17px;margin:0 0 10px">常见问答（FAQ）</h2><div style="margin-bottom:10px"><strong>--TEXT(...) 前面的两个减号 -- 是什么意思？</strong><p style="margin:4px 0 0;color:#4b5563">两个负号负负得正，把 TEXT 生成的日期文本 &quot;1995-08-16&quot; 强制运算转换为 Excel 真正可计算的日期数值。</p></div><div style="margin-bottom:10px"><strong>如果身份证号被 Excel 吃成 3.101E+17 且最后三位已经变 000 还能救回吗？</strong><p style="margin:4px 0 0;color:#4b5563">一旦保存并关闭了文件，丢失的最后 3 位数字永久不可逆恢复，只能重新从原始业务系统按文本重新导出！</p></div><div style="margin-bottom:10px"><strong>如何快速校验整列身份证号是否全部合法 18 位且无重复？</strong><p style="margin:4px 0 0;color:#4b5563">用 =LEN(TRIM(A2))=18 查长度，再用 =SUMPRODUCT(--($A$2:$A$500=A2))&gt;1 查重复（绝不用 COUNTIF）。</p></div></section>
+  <section style="margin-top:24px"><h2 style="font-size:17px;margin:0 0 10px">更多结构化速查</h2><ul style="padding-left:18px;line-height:1.9"><li><a href="./ref-327836.html" style="color:#2563eb;text-decoration:none">Excel 一键批量删除空白行（防误删）</a></li><li><a href="./ref-327835.html" style="color:#2563eb;text-decoration:none">CSV 文件用 Excel 打开中文乱码解决</a></li><li><a href="./ref-327834.html" style="color:#2563eb;text-decoration:none">PDF 表格无乱码精准转 Excel 方法</a></li><li><a href="./ref-327833.html" style="color:#2563eb;text-decoration:none">Word 自动生成目录与正文独立页码</a></li><li><a href="./ref-327832.html" style="color:#2563eb;text-decoration:none">Excel 输入身份证/长单号变科学计数法</a></li><li><a href="./ref-327831.html" style="color:#2563eb;text-decoration:none">Excel 合并单元格批量求和与取消填充</a></li></ul></section>
+  <p style="margin-top:26px;font-size:13px;color:#6b7280">原文出处：<a href="https://qqcqb.cn/ref-excel-idcard-birth-gender.html" style="color:#2563eb;font-weight:600">Excel 身份证号自动提取生日与性别（qqcqb.cn）</a> · 发布于 2026-12-23 · 更新于 2026-12-23 · <a href="./latest.html" style="color:#6b7280">更多最新收录</a></p>
+</main>
+</body>
+</html>

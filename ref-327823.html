@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TEXTJOIN 按条件合并多行文本模板 - 正宗家常菜谱步骤与热门小说百科解析库</title>
+<meta name="description" content="TEXTJOIN(分隔符, 是否忽略空单元格, 文本区域) 彻底告别手动用 &amp; 拼几十个单元格；结合 IF 条件即可实现“按部门把所有员工姓名用顿号合并到同一格”，再套 UNIQUE 还能自动去重！">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://866zx.github.io/classic-recipes-wiki/ref-327823.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:type" content="article">
+<meta property="og:title" content="TEXTJOIN 按条件合并多行文本模板 - 正宗家常菜谱步骤与热门小说百科解析库">
+<meta property="og:description" content="TEXTJOIN(分隔符, 是否忽略空单元格, 文本区域) 彻底告别手动用 &amp; 拼几十个单元格；结合 IF 条件即可实现“按部门把所有员工姓名用顿号合并到同一格”，再套 UNIQUE 还能自动去重！">
+<meta property="og:url" content="https://866zx.github.io/classic-recipes-wiki/ref-327823.html">
+<meta property="og:site_name" content="正宗家常菜谱步骤与热门小说百科解析库">
+<meta property="article:published_time" content="2026-12-23T18:31:03+08:00">
+<meta property="article:modified_time" content="2026-12-23T18:31:03+08:00">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","headline":"TEXTJOIN 按条件合并多行文本模板","description":"TEXTJOIN(分隔符, 是否忽略空单元格, 文本区域) 彻底告别手动用 & 拼几十个单元格；结合 IF 条件即可实现“按部门把所有员工姓名用顿号合并到同一格”，再套 UNIQUE 还能自动去重！","inLanguage":"zh-CN","datePublished":"2026-12-23T18:31:03+08:00","dateModified":"2026-12-23T18:31:03+08:00","mainEntityOfPage":"https://866zx.github.io/classic-recipes-wiki/ref-327823.html"},{"@type":"HowTo","name":"TEXTJOIN 按条件合并多行文本模板","description":"TEXTJOIN(分隔符, 是否忽略空单元格, 文本区域) 彻底告别手动用 & 拼几十个单元格；结合 IF 条件即可实现“按部门把所有员工姓名用顿号合并到同一格”，再套 UNIQUE 还能自动去重！","step":[{"@type":"HowToStep","position":1,"name":"按指定条件合并多行文本到同一格（逗号/顿号分隔）","text":"按指定条件合并多行文本到同一格（逗号/顿号分隔）"},{"@type":"HowToStep","position":2,"name":"按条件合并且自动去重（Excel 365/2021/新版 WPS）","text":"按条件合并且自动去重（Excel 365/2021/新版 WPS）"},{"@type":"HowToStep","position":3,"name":"把一行里散落的地址省/市/区/门牌无缝拼成完整地址","text":"把一行里散落的地址省/市/区/门牌无缝拼成完整地址"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"怎么让合并出来的多个人名在同一个格子里每人占一行？","acceptedAnswer":{"@type":"Answer","text":"将第一参数分隔符改为 CHAR(10)，例如 =TEXTJOIN(CHAR(10),TRUE,IF(...))，然后点顶部“开始→自动换行”即可优雅竖排显示！"}},{"@type":"Question","name":"CONCAT 和 TEXTJOIN 有什么区别？","acceptedAnswer":{"@type":"Answer","text":"CONCAT 不支持自动插入分隔符、也不能自动跳空单元格，日常文本合并几乎 100% 推荐用更强大的 TEXTJOIN。"}},{"@type":"Question","name":"老版 Excel 2016 没有 TEXTJOIN 怎么快速把同部门人名合并？","acceptedAnswer":{"@type":"Answer","text":"可升级 WPS/Excel，或在 Excel 2016 用辅助列累计拼接 =IF(A2=A1,C1&\"、\"&B2,B2)（先按部门排序）再取每组最后一行。"}}]}]}</script>
+</head>
+<body style="margin:0;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif;background:#fff;color:#111827">
+<main style="max-width:860px;margin:0 auto;padding:24px 16px 48px">
+  <nav style="font-size:13px;color:#6b7280;margin-bottom:12px"><a href="./" style="color:#2563eb;text-decoration:none">正宗家常菜谱步骤与热门小说百科解析库</a> &gt; 结构化速查 &gt; wiki</nav>
+  <h1 style="font-size:24px;line-height:1.35;margin:0 0 10px">TEXTJOIN 按条件合并多行文本模板</h1>
+  <p style="font-size:14px;color:#1e3a8a;background:#eff6ff;border-left:4px solid #2563eb;padding:12px 14px;border-radius:8px;line-height:1.75"><strong>速查摘要：</strong>TEXTJOIN(分隔符, 是否忽略空单元格, 文本区域) 彻底告别手动用 &amp; 拼几十个单元格；结合 IF 条件即可实现“按部门把所有员工姓名用顿号合并到同一格”，再套 UNIQUE 还能自动去重！</p>
+  <div style="margin:18px 0;padding:14px 16px;background:linear-gradient(135deg,#059669,#10b981);border-radius:10px;color:#fff;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px">
+    <div><strong>阅读主站完整速查手册与实时更新</strong><div style="font-size:12px;opacity:.92">原文权威出处：厂长资源</div></div>
+    <a href="https://qqcqb.cn/ref-excel-textjoin-concat.html" style="background:#fff;color:#047857;padding:8px 16px;border-radius:999px;font-weight:700;text-decoration:none;font-size:14px">直达主站原文出处 →</a>
+  </div>
+  <section style="margin:18px 0;padding:16px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:10px"><h2 style="font-size:18px;margin:0 0 10px">操作与排查步骤</h2><ol style="margin:0;padding-left:20px;line-height:1.85;color:#1f2937"><li style="margin-bottom:8px"><strong>按指定条件合并多行文本到同一格（逗号/顿号分隔）</strong>：按指定条件合并多行文本到同一格（逗号/顿号分隔）</li><li style="margin-bottom:8px"><strong>按条件合并且自动去重（Excel 365/2021/新版 WPS）</strong>：按条件合并且自动去重（Excel 365/2021/新版 WPS）</li><li style="margin-bottom:8px"><strong>把一行里散落的地址省/市/区/门牌无缝拼成完整地址</strong>：把一行里散落的地址省/市/区/门牌无缝拼成完整地址</li></ol></section>
+  
+  <section style="margin:18px 0;padding:14px 16px;background:#fffbeb;border:1px solid #fde68a;border-radius:10px"><h2 style="font-size:16px;margin:0 0 8px;color:#92400e">实用注意事项</h2><ul style="margin:0;padding-left:18px;line-height:1.8;color:#78350f"><li>如果要在合并出的每条记录之间实现单元格内自动换行，把分隔符写成 CHAR(10) 并给该单元格开启“自动换行”即可！</li><li>单单元格最多容纳 32,767 个字符，超长日志/海量明细拼接会触发 #VALUE! 溢出。</li></ul></section>
+  <section style="margin-top:22px;padding:16px;background:#f9fafb;border-radius:10px"><h2 style="font-size:17px;margin:0 0 10px">常见问答（FAQ）</h2><div style="margin-bottom:10px"><strong>怎么让合并出来的多个人名在同一个格子里每人占一行？</strong><p style="margin:4px 0 0;color:#4b5563">将第一参数分隔符改为 CHAR(10)，例如 =TEXTJOIN(CHAR(10),TRUE,IF(...))，然后点顶部“开始→自动换行”即可优雅竖排显示！</p></div><div style="margin-bottom:10px"><strong>CONCAT 和 TEXTJOIN 有什么区别？</strong><p style="margin:4px 0 0;color:#4b5563">CONCAT 不支持自动插入分隔符、也不能自动跳空单元格，日常文本合并几乎 100% 推荐用更强大的 TEXTJOIN。</p></div><div style="margin-bottom:10px"><strong>老版 Excel 2016 没有 TEXTJOIN 怎么快速把同部门人名合并？</strong><p style="margin:4px 0 0;color:#4b5563">可升级 WPS/Excel，或在 Excel 2016 用辅助列累计拼接 =IF(A2=A1,C1&amp;&quot;、&quot;&amp;B2,B2)（先按部门排序）再取每组最后一行。</p></div></section>
+  <section style="margin-top:24px"><h2 style="font-size:17px;margin:0 0 10px">更多结构化速查</h2><ul style="padding-left:18px;line-height:1.9"><li><a href="./ref-327837.html" style="color:#2563eb;text-decoration:none">Excel 数据透视表扩展数据源与自动刷新</a></li><li><a href="./ref-327836.html" style="color:#2563eb;text-decoration:none">Excel 一键批量删除空白行（防误删）</a></li><li><a href="./ref-327835.html" style="color:#2563eb;text-decoration:none">CSV 文件用 Excel 打开中文乱码解决</a></li><li><a href="./ref-327834.html" style="color:#2563eb;text-decoration:none">PDF 表格无乱码精准转 Excel 方法</a></li><li><a href="./ref-327833.html" style="color:#2563eb;text-decoration:none">Word 自动生成目录与正文独立页码</a></li><li><a href="./ref-327832.html" style="color:#2563eb;text-decoration:none">Excel 输入身份证/长单号变科学计数法</a></li></ul></section>
+  <p style="margin-top:26px;font-size:13px;color:#6b7280">原文出处：<a href="https://qqcqb.cn/ref-excel-textjoin-concat.html" style="color:#2563eb;font-weight:600">TEXTJOIN 按条件合并多行文本模板（qqcqb.cn）</a> · 发布于 2026-12-23 · 更新于 2026-12-23 · <a href="./latest.html" style="color:#6b7280">更多最新收录</a></p>
+</main>
+</body>
+</html>

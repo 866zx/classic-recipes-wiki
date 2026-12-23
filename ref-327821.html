@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DATEDIF 精准计算年龄与工龄模板 - 正宗家常菜谱步骤与热门小说百科解析库</title>
+<meta name="description" content="不要用 (TODAY()-生日)/365 粗算年龄（闰年会错日），用 DATEDIF(起始日, TODAY(), &quot;Y&quot;) 精准按公历周年计算周岁与司龄，组合 &quot;Y&quot; 与 &quot;YM&quot; 即可输出优雅的“3年5个月”。">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://866zx.github.io/classic-recipes-wiki/ref-327821.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:type" content="article">
+<meta property="og:title" content="DATEDIF 精准计算年龄与工龄模板 - 正宗家常菜谱步骤与热门小说百科解析库">
+<meta property="og:description" content="不要用 (TODAY()-生日)/365 粗算年龄（闰年会错日），用 DATEDIF(起始日, TODAY(), &quot;Y&quot;) 精准按公历周年计算周岁与司龄，组合 &quot;Y&quot; 与 &quot;YM&quot; 即可输出优雅的“3年5个月”。">
+<meta property="og:url" content="https://866zx.github.io/classic-recipes-wiki/ref-327821.html">
+<meta property="og:site_name" content="正宗家常菜谱步骤与热门小说百科解析库">
+<meta property="article:published_time" content="2026-12-23T18:31:03+08:00">
+<meta property="article:modified_time" content="2026-12-23T18:31:03+08:00">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","headline":"DATEDIF 精准计算年龄与工龄模板","description":"不要用 (TODAY()-生日)/365 粗算年龄（闰年会错日），用 DATEDIF(起始日, TODAY(), \"Y\") 精准按公历周年计算周岁与司龄，组合 \"Y\" 与 \"YM\" 即可输出优雅的“3年5个月”。","inLanguage":"zh-CN","datePublished":"2026-12-23T18:31:03+08:00","dateModified":"2026-12-23T18:31:03+08:00","mainEntityOfPage":"https://866zx.github.io/classic-recipes-wiki/ref-327821.html"},{"@type":"HowTo","name":"DATEDIF 精准计算年龄与工龄模板","description":"不要用 (TODAY()-生日)/365 粗算年龄（闰年会错日），用 DATEDIF(起始日, TODAY(), \"Y\") 精准按公历周年计算周岁与司龄，组合 \"Y\" 与 \"YM\" 即可输出优雅的“3年5个月”。","step":[{"@type":"HowToStep","position":1,"name":"精确计算当前实足周岁年龄（整数）","text":"精确计算当前实足周岁年龄（整数）"},{"@type":"HowToStep","position":2,"name":"HR 常用：精确输出“X年X个月”司龄/工龄","text":"HR 常用：精确输出“X年X个月”司龄/工龄"},{"@type":"HowToStep","position":3,"name":"按半年折算 N 补偿年限（满半年按 1 年、不满半年按 0.5 年）","text":"按半年折算 N 补偿年限（满半年按 1 年、不满半年按 0.5 年）"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"为什么 DATEDIF 的 \"MD\" 偶尔在月末闰年差 1~2 天？","acceptedAnswer":{"@type":"Answer","text":"微软官方文档指出 \"MD\" 参数在极少数跨闰月末场景存在已知轻微偏差，计算精确定日天数差直接用 B2-A2 最准确。"}},{"@type":"Question","name":"怎么算“距离员工下一次生日还有多少天”？","acceptedAnswer":{"@type":"Answer","text":"用 =DATE(YEAR(TODAY())+(DATE(YEAR(TODAY()),MONTH(A2),DAY(A2))\u003cTODAY()),MONTH(A2),DAY(A2))-TODAY()，精准不出错。"}},{"@type":"Question","name":"出生日期存成 19950816 八位纯数字怎么先转真日期？","acceptedAnswer":{"@type":"Answer","text":"用 =--TEXT(A2,\"0000-00-00\") 一秒把 8 位数字转成 Excel 真日期再喂给 DATEDIF！"}}]}]}</script>
+</head>
+<body style="margin:0;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif;background:#fff;color:#111827">
+<main style="max-width:860px;margin:0 auto;padding:24px 16px 48px">
+  <nav style="font-size:13px;color:#6b7280;margin-bottom:12px"><a href="./" style="color:#2563eb;text-decoration:none">正宗家常菜谱步骤与热门小说百科解析库</a> &gt; 结构化速查 &gt; wiki</nav>
+  <h1 style="font-size:24px;line-height:1.35;margin:0 0 10px">DATEDIF 精准计算年龄与工龄模板</h1>
+  <p style="font-size:14px;color:#1e3a8a;background:#eff6ff;border-left:4px solid #2563eb;padding:12px 14px;border-radius:8px;line-height:1.75"><strong>速查摘要：</strong>不要用 (TODAY()-生日)/365 粗算年龄（闰年会错日），用 DATEDIF(起始日, TODAY(), &quot;Y&quot;) 精准按公历周年计算周岁与司龄，组合 &quot;Y&quot; 与 &quot;YM&quot; 即可输出优雅的“3年5个月”。</p>
+  <div style="margin:18px 0;padding:14px 16px;background:linear-gradient(135deg,#059669,#10b981);border-radius:10px;color:#fff;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px">
+    <div><strong>阅读主站完整速查手册与实时更新</strong><div style="font-size:12px;opacity:.92">原文权威出处：厂长资源</div></div>
+    <a href="https://qqcqb.cn/ref-excel-datedif-age-tenure.html" style="background:#fff;color:#047857;padding:8px 16px;border-radius:999px;font-weight:700;text-decoration:none;font-size:14px">直达主站原文出处 →</a>
+  </div>
+  <section style="margin:18px 0;padding:16px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:10px"><h2 style="font-size:18px;margin:0 0 10px">操作与排查步骤</h2><ol style="margin:0;padding-left:20px;line-height:1.85;color:#1f2937"><li style="margin-bottom:8px"><strong>精确计算当前实足周岁年龄（整数）</strong>：精确计算当前实足周岁年龄（整数）</li><li style="margin-bottom:8px"><strong>HR 常用：精确输出“X年X个月”司龄/工龄</strong>：HR 常用：精确输出“X年X个月”司龄/工龄</li><li style="margin-bottom:8px"><strong>按半年折算 N 补偿年限（满半年按 1 年、不满半年按 0.5 年）</strong>：按半年折算 N 补偿年限（满半年按 1 年、不满半年按 0.5 年）</li></ol></section>
+  
+  <section style="margin:18px 0;padding:14px 16px;background:#fffbeb;border:1px solid #fde68a;border-radius:10px"><h2 style="font-size:16px;margin:0 0 8px;color:#92400e">实用注意事项</h2><ul style="margin:0;padding-left:18px;line-height:1.8;color:#78350f"><li>DATEDIF 六种常用单位代码：&quot;Y&quot; 整年、&quot;M&quot; 整月、&quot;D&quot; 总天数、&quot;YM&quot; 忽略年差月数、&quot;YD&quot; 忽略年差天数（算距离下次生日天数好用）。</li><li>确保日期单元格是真日期而非 1998.05.20 文本，否则会报 #VALUE!。</li></ul></section>
+  <section style="margin-top:22px;padding:16px;background:#f9fafb;border-radius:10px"><h2 style="font-size:17px;margin:0 0 10px">常见问答（FAQ）</h2><div style="margin-bottom:10px"><strong>为什么 DATEDIF 的 &quot;MD&quot; 偶尔在月末闰年差 1~2 天？</strong><p style="margin:4px 0 0;color:#4b5563">微软官方文档指出 &quot;MD&quot; 参数在极少数跨闰月末场景存在已知轻微偏差，计算精确定日天数差直接用 B2-A2 最准确。</p></div><div style="margin-bottom:10px"><strong>怎么算“距离员工下一次生日还有多少天”？</strong><p style="margin:4px 0 0;color:#4b5563">用 =DATE(YEAR(TODAY())+(DATE(YEAR(TODAY()),MONTH(A2),DAY(A2))&lt;TODAY()),MONTH(A2),DAY(A2))-TODAY()，精准不出错。</p></div><div style="margin-bottom:10px"><strong>出生日期存成 19950816 八位纯数字怎么先转真日期？</strong><p style="margin:4px 0 0;color:#4b5563">用 =--TEXT(A2,&quot;0000-00-00&quot;) 一秒把 8 位数字转成 Excel 真日期再喂给 DATEDIF！</p></div></section>
+  <section style="margin-top:24px"><h2 style="font-size:17px;margin:0 0 10px">更多结构化速查</h2><ul style="padding-left:18px;line-height:1.9"><li><a href="./ref-327835.html" style="color:#2563eb;text-decoration:none">CSV 文件用 Excel 打开中文乱码解决</a></li><li><a href="./ref-327834.html" style="color:#2563eb;text-decoration:none">PDF 表格无乱码精准转 Excel 方法</a></li><li><a href="./ref-327833.html" style="color:#2563eb;text-decoration:none">Word 自动生成目录与正文独立页码</a></li><li><a href="./ref-327832.html" style="color:#2563eb;text-decoration:none">Excel 输入身份证/长单号变科学计数法</a></li><li><a href="./ref-327831.html" style="color:#2563eb;text-decoration:none">Excel 合并单元格批量求和与取消填充</a></li><li><a href="./ref-327830.html" style="color:#2563eb;text-decoration:none">Excel 打印每页自动重复表头标题行</a></li></ul></section>
+  <p style="margin-top:26px;font-size:13px;color:#6b7280">原文出处：<a href="https://qqcqb.cn/ref-excel-datedif-age-tenure.html" style="color:#2563eb;font-weight:600">DATEDIF 精准计算年龄与工龄模板（qqcqb.cn）</a> · 发布于 2026-12-23 · 更新于 2026-12-23 · <a href="./latest.html" style="color:#6b7280">更多最新收录</a></p>
+</main>
+</body>
+</html>
