@@ -1,6 +1,6 @@
 # 正宗家常菜谱步骤与热门小说百科解析库
 
-> 精选零失败家常菜做法配料比例、减脂食谱，以及热门玄幻仙侠小说境界划分与文化科普词条。（自动同步更新于 **2026-12-24**）
+> 精选零失败家常菜做法配料比例、减脂食谱，以及热门玄幻仙侠小说境界划分与文化科普词条。（自动同步更新于 **2026-12-25**）
 
 - 在线网页版直达：**[https://866zx.github.io/classic-recipes-wiki/](https://866zx.github.io/classic-recipes-wiki/)**
 - 最新收录与新站导航：**[https://866zx.github.io/classic-recipes-wiki/latest.html](https://866zx.github.io/classic-recipes-wiki/latest.html)**
@@ -67,18 +67,18 @@
 - [中文字幕第10页怎么找更快（2027完整百科速查）](https://jciertu.cn/p-6390-E4B8ADE69687E5AD97E5B995E7ACAC10E9A1B5.html)
 - [丝袜挠脚心实测避坑指南](https://zoyiibi.cn/p-4852-E4B89DE8A29CE68CA0E8849AE5BF83.html)
 - [疯狂亲吻推荐：新手从零开始的温和教程](https://hannikan.cn/p-55203-f4-E796AFE78B82E4BAB2E590BB.html)
-- [糖醋排骨家庭简易做法搭配推荐：酒水菜品全方位搭配指南](http://cai.hpikvi.cn/p-103263-f2-E7B396E9868BE68E92E9AAA8E5AEB6E5BAADE7AE80E69893E5819AE6B395E690ADE9858DE68EA8E88D90.html)
+- [在家自制广东肠粉的做法米浆配方实测对比](http://cai.hpikvi.cn/p-147230-E59CA8E5AEB6E887AAE588B6E5B9BFE4B89CE882A0E7B289E79A84E5819AE6B395E7B1B3E6B586E9858DE696B9.html)
 - [中国历史朝代顺序及时间表核心脉络推荐](http://baike.hpikvi.cn/p-107441-f2-E4B8ADE59BBDE58E86E58FB2E69C9DE4BBA3E9A1BAE5BA8FE58F8AE697B6E997B4E8A1A8E68EA8E88D90.html)
 - [干锅花菜怎么炒脆嫩下饭：干锅花菜的正确炒制与选购避坑指南](http://cai.sxntmg.cn/p-143314-E5B9B2E99485E88AB1E88F9CE6808EE4B988E78292E88486E5ABA9E4B88BE9A5ADE8A786E9A291.html)
 - [SXNTMG百科科普专题首页](http://baike.sxntmg.cn/)
-- [复刻爆款酸菜鱼做法视频：去腥提鲜的3个关键细节](http://cai.ucibwv.cn/p-140315-E985B8E88F9CE9B1BCE79A84E5819AE6B395E8A786E9A291.html)
+- [蛋炒饭如何炒得粒粒分明又香呢：米饭水分与蛋液温度的博弈](http://cai.ucibwv.cn/p-145895-E89B8BE78292E9A5ADE5A682E4BD95E78292E5BE97E7B292E7B292E58886E6988EE58F88E9A699E591A2.html)
 - [凡人修仙传极阴结局怎么选：版本差异与观众偏好深度报告](http://baike.ucibwv.cn/p-108755-f2-E587A1E4BABAE4BFAEE4BB99E4BCA0E69E81E998B4E7BB93E5B180E6808EE4B988E98089.html)
 - [VTVVKD家常食谱专题首页](http://cai.vtvvkd.cn/)
-- [VTVVKD百科科普专题首页](http://baike.vtvvkd.cn/)
+- [巴纳姆效应和罗森塔尔效应：为何你总被心理测试拿捏](http://baike.vtvvkd.cn/p-147204-E5B7B4E7BAB3E5A786E69588E5BA94E5928CE7BD97E6A3AEE5A194E5B094E69588E5BA94.html)
 - [可乐鸡翅对比炸鸡版：酥嫩口感的备选做法与避坑指南](http://cai.xezwrm.cn/p-103487-f2-E58FAFE4B990E9B8A1E7BF85E6808EE4B988E785AEE5A5BDE59083E58F88E7AE80E58D95E8A786E9A291E981BFE59D91E8A681E782B9.html)
 - [遮天境界划分仙台境发展脉络与最新整理：时间线与阶段变化](http://baike.xezwrm.cn/p-92020-f2-E981AEE5A4A9E5A283E7958CE58892E58886E4BB99E58FB0E5A283E5AE9EE794A8E68A80E5B7A7.html)
 - [JQVPRE家常食谱专题首页](http://cai.jqvpre.cn/)
 - [太荒吞天诀 结局是核心亮点与细节深度解析](http://baike.jqvpre.cn/p-92305-f2-E5A4AAE88D92E5909EE5A4A9E8AF80E7BB93E5B180E698AFE8AFA6E7BB86E8A7A3E69E90.html)
-- [水煮肉片做法揭秘：拒绝假滑，还原川味灵魂](http://cai.edatyu.cn/p-139131-E6B0B4E785AEE88289E78987E79A84E5819AE6B395.html)
-- [诡秘之主免费阅读完整版：纵横中文网全本TXT资源合集与阅读指南](http://baike.edatyu.cn/p-138011-E8AFA1E7A798E4B98BE4B8BBE5858DE8B4B9E99885E8AFBBE5AE8CE695B4E78988.html)
+- [茄子的做法：选对品种、掌握火候，这几招让你炸锅也能炸出餐厅味](http://cai.edatyu.cn/p-139133-E88C84E5AD90E79A84E5819AE6B395.html)
+- [吹口哨效应与煤气灯效应：操控心理的两种隐秘机制](http://baike.edatyu.cn/p-147161-E590B9E58FA3E593A8E69588E5BA94E5928CE785A4E6B094E781AFE69588E5BA94.html)
 
