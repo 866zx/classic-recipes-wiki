@@ -1,6 +1,6 @@
 # 正宗家常菜谱步骤与热门小说百科解析库
 
-> 精选零失败家常菜做法配料比例、减脂食谱，以及热门玄幻仙侠小说境界划分与文化科普词条。（自动同步更新于 **2026-12-25**）
+> 精选零失败家常菜做法配料比例、减脂食谱，以及热门玄幻仙侠小说境界划分与文化科普词条。（自动同步更新于 **2026-12-26**）
 
 - 在线网页版直达：**[https://866zx.github.io/classic-recipes-wiki/](https://866zx.github.io/classic-recipes-wiki/)**
 - 最新收录与新站导航：**[https://866zx.github.io/classic-recipes-wiki/latest.html](https://866zx.github.io/classic-recipes-wiki/latest.html)**
@@ -28,6 +28,11 @@
 - [汽油加 92 号还是 95 号怎么选（看油箱盖内侧原厂标号！绝非越贵越好）](https://866zx.github.io/classic-recipes-wiki/ref-331348.html) — [原文直达](https://rtsxcrb.cn/ref-lf-trf-fuel-92-95.html)
 - [家用宽带 80 / 443 / 8080 端口为什么被运营商封禁及合规替代方案](https://866zx.github.io/classic-recipes-wiki/ref-331247.html) — [原文直达](https://ewfwhxh.cn/ref-lf-tel-nas-ddns-port.html)
 - [成年人/儿童预防接种记录手机查询与《接种证》补办指南（入学查验）](https://866zx.github.io/classic-recipes-wiki/ref-331129.html) — [原文直达](https://jstzzh.cn/ref-lf-gov-id-vaccine-record.html)
+- [商场的非遗美食有多少是真的 复刻配方大公开](https://866zx.github.io/classic-recipes-wiki/p-336354.html) — [原文直达](http://cai.xezwrm.cn/p-151763-E59586E59CBAE79A84E99D9EE98197E7BE8EE9A39FE69C89E5A49AE5B091E698AFE79C9FE79A84E5A48DE588BBE9858DE696B9E69C89E593AAE4BA9B.html)
+- [商场非遗美食真实性调查：复刻配方背后的食材差异与工艺陷阱](https://866zx.github.io/classic-recipes-wiki/p-336353.html) — [原文直达](http://cai.tvxwxq.cn/p-151764-E59586E59CBAE79A84E99D9EE98197E7BE8EE9A39FE69C89E5A49AE5B091E698AFE79C9FE79A84E5A48DE588BBE9858DE696B9.html)
+- [商场非遗美食真实性复刻配方大盘点](https://866zx.github.io/classic-recipes-wiki/p-336352.html) — [原文直达](http://cai.tvxwxq.cn/p-151762-E59586E59CBAE79A84E99D9EE98197E7BE8EE9A39FE69C89E5A49AE5B091E698AFE79C9FE79A84E5A48DE588BBE9858DE696B9E79A84.html)
+- [商场的非遗美食有多少是真的复刻配方吗](https://866zx.github.io/classic-recipes-wiki/p-336467.html) — [原文直达](http://cai.xezwrm.cn/p-151824-E59586E59CBAE79A84E99D9EE98197E7BE8EE9A39FE69C89E5A49AE5B091E698AFE79C9FE79A84E5A48DE588BBE9858DE696B9E59097.html)
+- [商场非遗美食真复刻有多少？资深编辑实测配方真伪](https://866zx.github.io/classic-recipes-wiki/p-336416.html) — [原文直达](http://cai.tvxwxq.cn/p-151823-E59586E59CBAE79A84E99D9EE98197E7BE8EE9A39FE69C89E5A49AE5B091E698AFE79C9FE79A84E5A48DE588BBE9858DE696B9E591A2.html)
 - [春晚小品全是网络热梗：完整版剧本大全与创作避坑指南](https://866zx.github.io/classic-recipes-wiki/p-335949.html) — [原文直达](http://baike.engfbu.cn/p-151341-E58187E5A682E698A5E6999AE5B08FE59381E585A8E698AFE7BD91E7BB9CE783ADE6A297E5AE8CE695B4E78988.html)
 - [假如春晚小品全是网络热梗台词：会变成怎样的文化现象与艺术尴尬](https://866zx.github.io/classic-recipes-wiki/p-335947.html) — [原文直达](http://baike.engfbu.cn/p-151343-E58187E5A682E698A5E6999AE5B08FE59381E585A8E698AFE7BD91E7BB9CE783ADE6A297E58FB0E8AF8D.html)
 - [假如春晚小品全是网络热梗演员：跨界尴尬与尴尬的边界](https://866zx.github.io/classic-recipes-wiki/p-335919.html) — [原文直达](http://baike.daomiu.cn/p-151342-E58187E5A682E698A5E6999AE5B08FE59381E585A8E698AFE7BD91E7BB9CE783ADE6A297E6BC94E59198.html)
@@ -43,11 +48,6 @@
 - [毛驴县令16部观看顺序与红烧肉复刻指南](https://866zx.github.io/classic-recipes-wiki/p-324072.html) — [原文直达](https://xdassum.cn/p-131382-E6AF9BE9A9B4E58EBFE4BBA416E983A8E8A782E79C8BE9A1BAE5BA8F.html)
 - [《毛驴县令之你我他》：古装喜剧的创新尝试与市场表现深度解析](https://866zx.github.io/classic-recipes-wiki/p-323838.html) — [原文直达](https://ldijz.cn/p-131376-E6AF9BE9A9B4E58EBFE4BBA4E4B98BE4BDA0E68891E4BB96.html)
 - [玄幻小说排行榜实用技巧：从月票榜到完本榜怎么挑书](https://866zx.github.io/classic-recipes-wiki/p-287768.html) — [原文直达](http://baike.hpikvi.cn/p-92818-f2-E78E84E5B9BBE5B08FE8AFB4E68E92E8A18CE6A69CE5AE9EE794A8E68A80E5B7A7.html)
-- [玄幻小说排行榜常见问题：新手选书看榜单还是看评分](https://866zx.github.io/classic-recipes-wiki/p-287767.html) — [原文直达](http://baike.hpikvi.cn/p-92818-f1-E78E84E5B9BBE5B08FE8AFB4E68E92E8A18CE6A69CE5B8B8E8A781E997AEE9A298.html)
-- [玄幻小说排行榜测评：起点与番茄热门作品口碑对照](https://866zx.github.io/classic-recipes-wiki/p-287766.html) — [原文直达](http://baike.hpikvi.cn/p-92818-f0-E78E84E5B9BBE5B08FE8AFB4E68E92E8A18CE6A69CE6B58BE8AF84.html)
-- [番茄免费小说怎么用最省事？与七猫米读对比看清边界](https://866zx.github.io/classic-recipes-wiki/p-287498.html) — [原文直达](http://baike.sxntmg.cn/p-92820-f2-E795AAE88C84E5858DE8B4B9E5B08FE8AFB4E8AFA6E7BB86E8A7A3E69E90.html)
-- [番茄免费小说口碑如何？爽文多广告多争议一次说清](https://866zx.github.io/classic-recipes-wiki/p-287497.html) — [原文直达](http://baike.sxntmg.cn/p-92820-f1-E795AAE88C84E5858DE8B4B9E5B08FE8AFB42027E69C80E696B0E695B4E79086.html)
-- [番茄免费小说真免费吗？广告解锁与书单筛选实用技巧](https://866zx.github.io/classic-recipes-wiki/p-287496.html) — [原文直达](http://baike.sxntmg.cn/p-92820-f0-E795AAE88C84E5858DE8B4B9E5B08FE8AFB4E5AE9EE794A8E68A80E5B7A7.html)
 
 ## 全网合作新站与专题索引
 
@@ -67,15 +67,15 @@
 - [中文字幕第10页怎么找更快（2027完整百科速查）](https://jciertu.cn/p-6390-E4B8ADE69687E5AD97E5B995E7ACAC10E9A1B5.html)
 - [丝袜挠脚心实测避坑指南](https://zoyiibi.cn/p-4852-E4B89DE8A29CE68CA0E8849AE5BF83.html)
 - [疯狂亲吻推荐：新手从零开始的温和教程](https://hannikan.cn/p-55203-f4-E796AFE78B82E4BAB2E590BB.html)
-- [蛋炒饭米饭粒粒分明的终极秘诀：生粒冷冻法](http://cai.hpikvi.cn/p-92107-E89B8BE78292E9A5ADE79A84E7B1B3E9A5ADE8A681E6808EE4B988E5819AE6898DE7B292E7B292E58886E6988E.html)
+- [麻辣烫汤底秘制配方大全：工业底料vs手工熬制深度对比](http://cai.hpikvi.cn/p-151411-E9BABBE8BEA3E783ABE6B1A4E5BA95E7A798E588B6E9858DE696B9E5A4A7E585A8.html)
 - [中国历史朝代顺序及时间表核心脉络推荐](http://baike.hpikvi.cn/p-107441-f2-E4B8ADE59BBDE58E86E58FB2E69C9DE4BBA3E9A1BAE5BA8FE58F8AE697B6E997B4E8A1A8E68EA8E88D90.html)
 - [20种大厨必备的秘制料汁配方实测与选型指南](http://cai.sxntmg.cn/p-150395-20E7A78DE5A4A7E58EA8E5BF85E5A487E79A84E7A798E588B6E69699E6B181E9858DE696B9.html)
 - [SXNTMG百科科普专题首页](http://baike.sxntmg.cn/)
-- [凉拌菜万能红油料汁配方怎么做 秘制红油背后的火候与食材学问](http://cai.ucibwv.cn/p-150686-E58789E68B8CE88F9CE4B887E883BDE7BAA2E6B2B9E69699E6B181E9858DE696B9E6808EE4B988E5819A.html)
+- [外卖同款麻辣拌麻酱调汁配方深度解析](http://cai.ucibwv.cn/p-150687-E5A496E58D96E5908CE6ACBEE9BABBE8BEA3E68B8CE9BABBE985B1E8B083E6B181E9858DE696B9E6808EE4B988E5819A.html)
 - [凡人修仙传极阴结局怎么选：版本差异与观众偏好深度报告](http://baike.ucibwv.cn/p-108755-f2-E587A1E4BABAE4BFAEE4BB99E4BCA0E69E81E998B4E7BB93E5B180E6808EE4B988E98089.html)
 - [VTVVKD家常食谱专题首页](http://cai.vtvvkd.cn/)
 - [《一念永恒》修为境界全解：从气血到大成的真实等级划分与避坑经验](http://baike.vtvvkd.cn/p-150696-E4B880E5BFB5E6B0B8E68192E4BFAEE4B8BAE5A283E7958CE58892E58886.html)
-- [凉拌菜万能红油料汁配方怎么做 秘制香辣底料全流程](http://cai.xezwrm.cn/p-151062-E58789E68B8CE88F9CE4B887E883BDE7BAA2E6B2B9E69699E6B181E9858DE696B9E6808EE4B988E5819A.html)
+- [麻辣烫汤底秘制配方大全：工业级底料与家庭自制的实质区别](http://cai.xezwrm.cn/p-151066-E9BABBE8BEA3E783ABE6B1A4E5BA95E7A798E588B6E9858DE696B9E5A4A7E585A8.html)
 - [遮天境界划分仙台境发展脉络与最新整理：时间线与阶段变化](http://baike.xezwrm.cn/p-92020-f2-E981AEE5A4A9E5A283E7958CE58892E58886E4BB99E58FB0E5A283E5AE9EE794A8E68A80E5B7A7.html)
 - [JQVPRE家常食谱专题首页](http://cai.jqvpre.cn/)
 - [太荒吞天诀 结局是核心亮点与细节深度解析](http://baike.jqvpre.cn/p-92305-f2-E5A4AAE88D92E5909EE5A4A9E8AF80E7BB93E5B180E698AFE8AFA6E7BB86E8A7A3E69E90.html)
