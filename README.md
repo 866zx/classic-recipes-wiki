@@ -28,6 +28,7 @@
 - [汽油加 92 号还是 95 号怎么选（看油箱盖内侧原厂标号！绝非越贵越好）](https://866zx.github.io/classic-recipes-wiki/ref-331348.html) — [原文直达](https://rtsxcrb.cn/ref-lf-trf-fuel-92-95.html)
 - [家用宽带 80 / 443 / 8080 端口为什么被运营商封禁及合规替代方案](https://866zx.github.io/classic-recipes-wiki/ref-331247.html) — [原文直达](https://ewfwhxh.cn/ref-lf-tel-nas-ddns-port.html)
 - [成年人/儿童预防接种记录手机查询与《接种证》补办指南（入学查验）](https://866zx.github.io/classic-recipes-wiki/ref-331129.html) — [原文直达](https://jstzzh.cn/ref-lf-gov-id-vaccine-record.html)
+- [假如春晚小品全是网络热梗：从‘相声圈’到‘梗圈’的文化撞车](https://866zx.github.io/classic-recipes-wiki/p-334843.html) — [原文直达](http://baike.srxdl.cn/p-150348-E58187E5A682E698A5E6999AE5B08FE59381E585A8E698AFE7BD91E7BB9CE783ADE6A297E4BB80E4B988E6A297E5958A.html)
 - [以他人之名女主角是谁？揭秘电影《以他人之名》的女主角与创作背景](https://866zx.github.io/classic-recipes-wiki/p-324934.html) — [原文直达](https://nnlubnv.cn/p-133319-E4BBA5E4BB96E4BABAE4B98BE5908DE5A5B3E4B8BBE8A792E698AFE8B081.html)
 - [www.8x.cn 官方正版授权：资深编辑实测 3 大经典菜品的完美复刻方案](https://866zx.github.io/classic-recipes-wiki/p-323979.html) — [原文直达](https://hannikan.cn/p-131412-www8xcn.html)
 - [红烧肉的家常做法与选肉避坑指南](https://866zx.github.io/classic-recipes-wiki/p-323883.html) — [原文直达](https://xjdiwiv.cn/p-131421-8x8xcoE585B3E4BA8EE68891E4BBAC.html)
@@ -47,7 +48,6 @@
 - [地三鲜少油家常做法视频：空气炸锅版免油炸](https://866zx.github.io/classic-recipes-wiki/p-318222.html) — [原文直达](https://xjdiwiv.cn/p-126961-E59CB0E4B889E9B29CE5B091E6B2B9E5AEB6E5B8B8E5819AE6B395E8A786E9A291.html)
 - [地三鲜少油家常做法简单，去伪存真不炸锅](https://866zx.github.io/classic-recipes-wiki/p-318188.html) — [原文直达](https://hannikan.cn/p-126960-E59CB0E4B889E9B29CE5B091E6B2B9E5AEB6E5B8B8E5819AE6B395E7AE80E58D95.html)
 - [发面蒸包子松软不塌做法窍门：死面与活面的关键分水岭](https://866zx.github.io/classic-recipes-wiki/p-317849.html) — [原文直达](https://gaucptt.cn/p-126529-E58F91E99DA2E892B8E58C85E5AD90E69DBEE8BDAFE4B88DE5A18CE5819AE6B395E7AA8DE997A8.html)
-- [韭菜鸡蛋饺子不出水做法大全：老厨人的控油锁水秘籍](https://866zx.github.io/classic-recipes-wiki/p-317838.html) — [原文直达](https://aeeeeel.cn/p-126533-E99FADE88F9CE9B8A1E89B8BE9A5BAE5AD90E4B88DE587BAE6B0B4E5819AE6B395E5A4A7E585A8.html)
 
 ## 全网合作新站与专题索引
 
@@ -69,16 +69,16 @@
 - [疯狂亲吻推荐：新手从零开始的温和教程](https://hannikan.cn/p-55203-f4-E796AFE78B82E4BAB2E590BB.html)
 - [在家自制广东肠粉的做法米浆配方实测对比](http://cai.hpikvi.cn/p-147230-E59CA8E5AEB6E887AAE588B6E5B9BFE4B89CE882A0E7B289E79A84E5819AE6B395E7B1B3E6B586E9858DE696B9.html)
 - [中国历史朝代顺序及时间表核心脉络推荐](http://baike.hpikvi.cn/p-107441-f2-E4B8ADE59BBDE58E86E58FB2E69C9DE4BBA3E9A1BAE5BA8FE58F8AE697B6E997B4E8A1A8E68EA8E88D90.html)
-- [干锅花菜怎么炒脆嫩下饭：干锅花菜的正确炒制与选购避坑指南](http://cai.sxntmg.cn/p-143314-E5B9B2E99485E88AB1E88F9CE6808EE4B988E78292E88486E5ABA9E4B88BE9A5ADE8A786E9A291.html)
+- [20种大厨必备的秘制料汁配方实测与选型指南](http://cai.sxntmg.cn/p-150395-20E7A78DE5A4A7E58EA8E5BF85E5A487E79A84E7A798E588B6E69699E6B181E9858DE696B9.html)
 - [SXNTMG百科科普专题首页](http://baike.sxntmg.cn/)
-- [蛋炒饭如何炒得粒粒分明又香呢：米饭水分与蛋液温度的博弈](http://cai.ucibwv.cn/p-145895-E89B8BE78292E9A5ADE5A682E4BD95E78292E5BE97E7B292E7B292E58886E6988EE58F88E9A699E591A2.html)
+- [扇贝的家常做法：平底锅煎制的黄金时间与水分控制全解析](http://cai.ucibwv.cn/p-142074-E68987E8B49DE79A84E5AEB6E5B8B8E5819AE6B395.html)
 - [凡人修仙传极阴结局怎么选：版本差异与观众偏好深度报告](http://baike.ucibwv.cn/p-108755-f2-E587A1E4BABAE4BFAEE4BB99E4BCA0E69E81E998B4E7BB93E5B180E6808EE4B988E98089.html)
 - [VTVVKD家常食谱专题首页](http://cai.vtvvkd.cn/)
-- [巴纳姆效应和罗森塔尔效应：为何你总被心理测试拿捏](http://baike.vtvvkd.cn/p-147204-E5B7B4E7BAB3E5A786E69588E5BA94E5928CE7BD97E6A3AEE5A194E5B094E69588E5BA94.html)
+- [人体冷知识趣味科普大全图文：这些真相颠覆你的认知](http://baike.vtvvkd.cn/p-145628-E4BABAE4BD93E586B7E79FA5E8AF86E8B6A3E591B3E7A791E699AEE5A4A7E585A8E59BBEE69687.html)
 - [可乐鸡翅对比炸鸡版：酥嫩口感的备选做法与避坑指南](http://cai.xezwrm.cn/p-103487-f2-E58FAFE4B990E9B8A1E7BF85E6808EE4B988E785AEE5A5BDE59083E58F88E7AE80E58D95E8A786E9A291E981BFE59D91E8A681E782B9.html)
 - [遮天境界划分仙台境发展脉络与最新整理：时间线与阶段变化](http://baike.xezwrm.cn/p-92020-f2-E981AEE5A4A9E5A283E7958CE58892E58886E4BB99E58FB0E5A283E5AE9EE794A8E68A80E5B7A7.html)
 - [JQVPRE家常食谱专题首页](http://cai.jqvpre.cn/)
 - [太荒吞天诀 结局是核心亮点与细节深度解析](http://baike.jqvpre.cn/p-92305-f2-E5A4AAE88D92E5909EE5A4A9E8AF80E7BB93E5B180E698AFE8AFA6E7BB86E8A7A3E69E90.html)
-- [茄子的做法：选对品种、掌握火候，这几招让你炸锅也能炸出餐厅味](http://cai.edatyu.cn/p-139133-E88C84E5AD90E79A84E5819AE6B395.html)
-- [吹口哨效应与煤气灯效应：操控心理的两种隐秘机制](http://baike.edatyu.cn/p-147161-E590B9E58FA3E593A8E69588E5BA94E5928CE785A4E6B094E781AFE69588E5BA94.html)
+- [EDATYU家常食谱专题首页](http://cai.edatyu.cn/)
+- [EDATYU百科科普专题首页](http://baike.edatyu.cn/)
 
