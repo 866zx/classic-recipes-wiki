@@ -29,6 +29,8 @@
 - [家用宽带 80 / 443 / 8080 端口为什么被运营商封禁及合规替代方案](https://866zx.github.io/classic-recipes-wiki/ref-331247.html) — [原文直达](https://ewfwhxh.cn/ref-lf-tel-nas-ddns-port.html)
 - [成年人/儿童预防接种记录手机查询与《接种证》补办指南（入学查验）](https://866zx.github.io/classic-recipes-wiki/ref-331129.html) — [原文直达](https://jstzzh.cn/ref-lf-gov-id-vaccine-record.html)
 - [雨伞发霉怎么清洗：区分伞布材质与霉斑成因](https://866zx.github.io/classic-recipes-wiki/p-337832.html) — [原文直达](https://hnhkpa.cn/p-52408-f0-E99BA8E4BC9EE58F91E99C89E6808EE4B988E6B885E6B497.html)
+- [龙场悟道是什么梗？揭开其背后的真实渊源与流行逻辑](https://866zx.github.io/classic-recipes-wiki/p-338145.html) — [原文直达](https://shwxgzx.cn/p-156522-E9BE99E59CBAE6829FE98193E698AFE4BB80E4B988E6A297E6848FE6809D.html)
+- [龙场悟道是什么梗 什么梗出自哪里 王阳明心学真相](https://866zx.github.io/classic-recipes-wiki/p-338144.html) — [原文直达](https://xzwsyin.cn/p-156523-E9BE99E59CBAE6829FE98193E698AFE4BB80E4B988E6A297E4BB80E4B988E6A297E587BAE887AAE593AAE9878C.html)
 - [商场的非遗美食有多少是真的 复刻配方大公开](https://866zx.github.io/classic-recipes-wiki/p-336354.html) — [原文直达](http://cai.xezwrm.cn/p-151763-E59586E59CBAE79A84E99D9EE98197E7BE8EE9A39FE69C89E5A49AE5B091E698AFE79C9FE79A84E5A48DE588BBE9858DE696B9E69C89E593AAE4BA9B.html)
 - [商场非遗美食真实性调查：复刻配方背后的食材差异与工艺陷阱](https://866zx.github.io/classic-recipes-wiki/p-336353.html) — [原文直达](http://cai.tvxwxq.cn/p-151764-E59586E59CBAE79A84E99D9EE98197E7BE8EE9A39FE69C89E5A49AE5B091E698AFE79C9FE79A84E5A48DE588BBE9858DE696B9.html)
 - [商场非遗美食真实性复刻配方大盘点](https://866zx.github.io/classic-recipes-wiki/p-336352.html) — [原文直达](http://cai.tvxwxq.cn/p-151762-E59586E59CBAE79A84E99D9EE98197E7BE8EE9A39FE69C89E5A49AE5B091E698AFE79C9FE79A84E5A48DE588BBE9858DE696B9E79A84.html)
@@ -41,13 +43,11 @@
 - [年度鬼畜热梗拍摄现场是真的吗？揭秘梗圈拍摄真相与常见误区](https://866zx.github.io/classic-recipes-wiki/p-336013.html) — [原文直达](http://baike.engfbu.cn/p-151345-E5B9B4E5BAA6E9ACBCE7959CE783ADE6A297E68B8DE69184E78EB0E59CBAE698AFE79C9FE79A84E59097.html)
 - [年度鬼畜热梗拍摄现场视频：从萌芽到巅峰的完整生存指南](https://866zx.github.io/classic-recipes-wiki/p-335917.html) — [原文直达](http://baike.daomiu.cn/p-151344-E5B9B4E5BAA6E9ACBCE7959CE783ADE6A297E68B8DE69184E78EB0E59CBAE8A786E9A291.html)
 - [假如春晚小品全是网络热梗：从‘相声圈’到‘梗圈’的文化撞车](https://866zx.github.io/classic-recipes-wiki/p-334843.html) — [原文直达](http://baike.srxdl.cn/p-150348-E58187E5A682E698A5E6999AE5B08FE59381E585A8E698AFE7BD91E7BB9CE783ADE6A297E4BB80E4B988E6A297E5958A.html)
+- [极品家丁禹岩小说凭什么成为穿越架空类标杆](https://866zx.github.io/classic-recipes-wiki/p-338628.html) — [原文直达](https://eabgnbzu.cn/p-157123-E69E81E59381E5AEB6E4B881E7A6B9E5B2A9E5B08FE8AFB4.html)
+- [《非份之罪》百度百科条目深度解析：梗起源、热度与常见误区全拆解](https://866zx.github.io/classic-recipes-wiki/p-338613.html) — [原文直达](https://kxbheof.cn/p-155282-E99D9EE4BBBDE4B98BE7BDAAE799BEE5BAA6E799BEE7A791.html)
 - [《极品家丁》百度百科真实条目深度复盘：核心梗、人物设定与常见误区全解](https://866zx.github.io/classic-recipes-wiki/p-337366.html) — [原文直达](http://baike.daomiu.cn/p-153579-E69E81E59381E5AEB6E4B881E799BEE5BAA6E799BEE7A791.html)
 - [青春共体第一季百度百科完整梳理：播出时间、阵容与看点全解析](https://866zx.github.io/classic-recipes-wiki/p-335409.html) — [原文直达](http://baike.xgobab.cn/p-150706-E99D92E698A5E585B1E4BD93E7ACACE4B880E5ADA3E799BEE5BAA6E799BEE7A791.html)
 - [以他人之名女主角是谁？揭秘电影《以他人之名》的女主角与创作背景](https://866zx.github.io/classic-recipes-wiki/p-324934.html) — [原文直达](https://nnlubnv.cn/p-133319-E4BBA5E4BB96E4BABAE4B98BE5908DE5A5B3E4B8BBE8A792E698AFE8B081.html)
-- [www.8x.cn 官方正版授权：资深编辑实测 3 大经典菜品的完美复刻方案](https://866zx.github.io/classic-recipes-wiki/p-323979.html) — [原文直达](https://hannikan.cn/p-131412-www8xcn.html)
-- [红烧肉的家常做法与选肉避坑指南](https://866zx.github.io/classic-recipes-wiki/p-323883.html) — [原文直达](https://xjdiwiv.cn/p-131421-8x8xcoE585B3E4BA8EE68891E4BBAC.html)
-- [Carmen Electra花花公子同名特辑：经典视觉与现代审美的重构](https://866zx.github.io/classic-recipes-wiki/p-324785.html) — [原文直达](https://hannikan.cn/p-132974-carmenelectraE88AB1E88AB1E585ACE5AD90.html)
-- [阳光房隔热膜哪个牌子好：避坑指南与核心参数全解析](https://866zx.github.io/classic-recipes-wiki/p-324314.html) — [原文直达](https://shwxgzx.cn/p-131345-E998B3E58589E688BFE99A94E783ADE8869CE593AAE4B8AAE7898CE5AD90E5A5BD.html)
 
 ## 全网合作新站与专题索引
 
