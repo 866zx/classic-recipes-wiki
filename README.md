@@ -43,11 +43,11 @@
 - [年度鬼畜热梗拍摄现场是真的吗？揭秘梗圈拍摄真相与常见误区](https://866zx.github.io/classic-recipes-wiki/p-336013.html) — [原文直达](http://baike.engfbu.cn/p-151345-E5B9B4E5BAA6E9ACBCE7959CE783ADE6A297E68B8DE69184E78EB0E59CBAE698AFE79C9FE79A84E59097.html)
 - [年度鬼畜热梗拍摄现场视频：从萌芽到巅峰的完整生存指南](https://866zx.github.io/classic-recipes-wiki/p-335917.html) — [原文直达](http://baike.daomiu.cn/p-151344-E5B9B4E5BAA6E9ACBCE7959CE783ADE6A297E68B8DE69184E78EB0E59CBAE8A786E9A291.html)
 - [假如春晚小品全是网络热梗：从‘相声圈’到‘梗圈’的文化撞车](https://866zx.github.io/classic-recipes-wiki/p-334843.html) — [原文直达](http://baike.srxdl.cn/p-150348-E58187E5A682E698A5E6999AE5B08FE59381E585A8E698AFE7BD91E7BB9CE783ADE6A297E4BB80E4B988E6A297E5958A.html)
+- [《流浪地球》原著小说：刘慈欣构建的硬科幻灾难图景与电影改编的本质差异](https://866zx.github.io/classic-recipes-wiki/p-340081.html) — [原文直达](https://kxbheof.cn/p-158469-E6B581E6B5AAE59CB0E79083E58E9FE89197.html)
 - [人生来点甜百度百科：综艺里的真实人设与流量逻辑](https://866zx.github.io/classic-recipes-wiki/p-339925.html) — [原文直达](https://yhklyje.cn/p-157906-E4BABAE7949FE69DA5E782B9E7949CE799BEE5BAA6E799BEE7A791.html)
 - [极品家丁禹岩小说凭什么成为穿越架空类标杆](https://866zx.github.io/classic-recipes-wiki/p-338628.html) — [原文直达](https://eabgnbzu.cn/p-157123-E69E81E59381E5AEB6E4B881E7A6B9E5B2A9E5B08FE8AFB4.html)
 - [《非份之罪》百度百科条目深度解析：梗起源、热度与常见误区全拆解](https://866zx.github.io/classic-recipes-wiki/p-338613.html) — [原文直达](https://kxbheof.cn/p-155282-E99D9EE4BBBDE4B98BE7BDAAE799BEE5BAA6E799BEE7A791.html)
 - [《极品家丁》百度百科真实条目深度复盘：核心梗、人物设定与常见误区全解](https://866zx.github.io/classic-recipes-wiki/p-337366.html) — [原文直达](http://baike.daomiu.cn/p-153579-E69E81E59381E5AEB6E4B881E799BEE5BAA6E799BEE7A791.html)
-- [青春共体第一季百度百科完整梳理：播出时间、阵容与看点全解析](https://866zx.github.io/classic-recipes-wiki/p-335409.html) — [原文直达](http://baike.xgobab.cn/p-150706-E99D92E698A5E585B1E4BD93E7ACACE4B880E5ADA3E799BEE5BAA6E799BEE7A791.html)
 
 ## 全网合作新站与专题索引
 
