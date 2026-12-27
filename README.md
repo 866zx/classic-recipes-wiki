@@ -1,6 +1,6 @@
 # 正宗家常菜谱步骤与热门小说百科解析库
 
-> 精选零失败家常菜做法配料比例、减脂食谱，以及热门玄幻仙侠小说境界划分与文化科普词条。（自动同步更新于 **2026-12-27**）
+> 精选零失败家常菜做法配料比例、减脂食谱，以及热门玄幻仙侠小说境界划分与文化科普词条。（自动同步更新于 **2026-12-28**）
 
 - 在线网页版直达：**[https://866zx.github.io/classic-recipes-wiki/](https://866zx.github.io/classic-recipes-wiki/)**
 - 最新收录与新站导航：**[https://866zx.github.io/classic-recipes-wiki/latest.html](https://866zx.github.io/classic-recipes-wiki/latest.html)**
@@ -47,7 +47,7 @@
 - [假如春晚小品全是网络热梗：从‘相声圈’到‘梗圈’的文化撞车](https://866zx.github.io/classic-recipes-wiki/p-334843.html) — [原文直达](http://baike.srxdl.cn/p-150348-E58187E5A682E698A5E6999AE5B08FE59381E585A8E698AFE7BD91E7BB9CE783ADE6A297E4BB80E4B988E6A297E5958A.html)
 - [赛博英雄传小说为什么能让人一口气读完？拆解它的叙事密码](https://866zx.github.io/classic-recipes-wiki/p-341275.html) — [原文直达](https://mdjyjge.cn/p-160252-E8B59BE58D9AE88BB1E99B84E4BCA0E5B08FE8AFB4.html)
 - [老板自学法律硬刚商标碰瓷小说：从被动挨打到反杀维权](https://866zx.github.io/classic-recipes-wiki/p-341822.html) — [原文直达](https://ldijz.cn/p-159922-E88081E69DBFE887AAE5ADA6E6B395E5BE8BE7A1ACE5889AE59586E6A087E7A2B0E793B7E5B08FE8AFB4.html)
-- [明日乐园原著小说：从误读改编到作品本质的真实解析](https://866zx.github.io/classic-recipes-wiki/p-340125.html) — [原文直达](https://vdfpbmu.cn/p-159074-E6988EE697A5E4B990E59BADE58E9FE89197E5B08FE8AFB4.html)
+- [把这座岛拆成毛线的小说：从误区到真相的完整解析](https://866zx.github.io/classic-recipes-wiki/p-343090.html) — [原文直达](https://muiplvk.cn/p-161665-E68A8AE8BF99E5BAA7E5B29BE68B86E68890E6AF9BE7BABFE79A84E5B08FE8AFB4.html)
 
 ## 全网合作新站与专题索引
 
@@ -65,8 +65,8 @@
 - [嗯啊啊啊推荐：新手先学会判断语境（2026最新全解）](https://zoyiibi.cn/p-42095-f0-E597AFE5958AE5958AE5958A.html)
 - [中文字幕第10页怎么找更快（2027完整百科速查）](https://jciertu.cn/p-6390-E4B8ADE69687E5AD97E5B995E7ACAC10E9A1B5.html)
 - [年青的母亲是什么（2027完整百科速查）](https://zoyiibi.cn/p-6174-f2-E5B9B4E99D92E79A84E6AF8DE4BAB2.html)
-- [疯狂亲吻推荐：新手从零开始的温和教程](https://hannikan.cn/p-55203-f4-E796AFE78B82E4BAB2E590BB.html)
 - [颐和园 电影在线观看测评：常见坑盘点（2026实用教程）](https://dwewygo.cn/p-32200-f0-E9A290E5928CE59BADE794B5E5BDB1E59CA8E7BABFE8A782E79C8B.html)
+- [疯狂亲吻推荐：新手从零开始的温和教程](https://hannikan.cn/p-55203-f4-E796AFE78B82E4BAB2E590BB.html)
 - [麻辣烫汤底秘制配方大全：工业底料vs手工熬制深度对比](http://cai.hpikvi.cn/p-151411-E9BABBE8BEA3E783ABE6B1A4E5BA95E7A798E588B6E9858DE696B9E5A4A7E585A8.html)
 - [中国历史朝代顺序及时间表核心脉络推荐](http://baike.hpikvi.cn/p-107441-f2-E4B8ADE59BBDE58E86E58FB2E69C9DE4BBA3E9A1BAE5BA8FE58F8AE697B6E997B4E8A1A8E68EA8E88D90.html)
 - [20种大厨必备的秘制料汁配方实测与选型指南](http://cai.sxntmg.cn/p-150395-20E7A78DE5A4A7E58EA8E5BF85E5A487E79A84E7A798E588B6E69699E6B181E9858DE696B9.html)
