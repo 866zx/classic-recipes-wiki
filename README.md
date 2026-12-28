@@ -1,6 +1,6 @@
 # 正宗家常菜谱步骤与热门小说百科解析库
 
-> 精选零失败家常菜做法配料比例、减脂食谱，以及热门玄幻仙侠小说境界划分与文化科普词条。（自动同步更新于 **2026-12-28**）
+> 精选零失败家常菜做法配料比例、减脂食谱，以及热门玄幻仙侠小说境界划分与文化科普词条。（自动同步更新于 **2026-12-29**）
 
 - 在线网页版直达：**[https://866zx.github.io/classic-recipes-wiki/](https://866zx.github.io/classic-recipes-wiki/)**
 - 最新收录与新站导航：**[https://866zx.github.io/classic-recipes-wiki/latest.html](https://866zx.github.io/classic-recipes-wiki/latest.html)**
@@ -33,6 +33,9 @@
 - [AI攻破L猜想的「上位成果」小说到底在写什么？](https://866zx.github.io/classic-recipes-wiki/p-341483.html) — [原文直达](https://kxbheof.cn/p-160289-aiE694BBE7A0B4E7BB88E69E81lE78C9CE683B3E79A84E4B88AE4BD8DE68890E69E9CE5B08FE8AFB4.html)
 - [龙场悟道是什么梗？揭开其背后的真实渊源与流行逻辑](https://866zx.github.io/classic-recipes-wiki/p-338145.html) — [原文直达](https://shwxgzx.cn/p-156522-E9BE99E59CBAE6829FE98193E698AFE4BB80E4B988E6A297E6848FE6809D.html)
 - [龙场悟道是什么梗 什么梗出自哪里 王阳明心学真相](https://866zx.github.io/classic-recipes-wiki/p-338144.html) — [原文直达](https://xzwsyin.cn/p-156523-E9BE99E59CBAE6829FE98193E698AFE4BB80E4B988E6A297E4BB80E4B988E6A297E587BAE887AAE593AAE9878C.html)
+- [所以我伤悲是什么梗的歌：原曲《悬溺》与短视频二创的真相](https://866zx.github.io/classic-recipes-wiki/p-346095.html) — [原文直达](https://muiplvk.cn/p-166507-E68980E4BBA5E68891E4BCA4E682B2E698AFE4BB80E4B988E6A297E79A84E6AD8C.html)
+- [所以我伤悲是什么梗？这梗背后的真实出处与误区大盘点](https://866zx.github.io/classic-recipes-wiki/p-345952.html) — [原文直达](https://onyfxpm.cn/p-166508-E68980E4BBA5E68891E4BCA4E682B2E698AFE4BB80E4B988E6A297E4BB80E4B988E6A297.html)
+- [所以我伤悲是什么梗出处：源自《喜羊羊与灰太狼》的经典台词解析](https://866zx.github.io/classic-recipes-wiki/p-345951.html) — [原文直达](https://onyfxpm.cn/p-166506-E68980E4BBA5E68891E4BCA4E682B2E698AFE4BB80E4B988E6A297E587BAE5A484.html)
 - [商场的非遗美食有多少是真的 复刻配方大公开](https://866zx.github.io/classic-recipes-wiki/p-336354.html) — [原文直达](http://cai.xezwrm.cn/p-151763-E59586E59CBAE79A84E99D9EE98197E7BE8EE9A39FE69C89E5A49AE5B091E698AFE79C9FE79A84E5A48DE588BBE9858DE696B9E69C89E593AAE4BA9B.html)
 - [商场非遗美食真实性调查：复刻配方背后的食材差异与工艺陷阱](https://866zx.github.io/classic-recipes-wiki/p-336353.html) — [原文直达](http://cai.tvxwxq.cn/p-151764-E59586E59CBAE79A84E99D9EE98197E7BE8EE9A39FE69C89E5A49AE5B091E698AFE79C9FE79A84E5A48DE588BBE9858DE696B9.html)
 - [商场非遗美食真实性复刻配方大盘点](https://866zx.github.io/classic-recipes-wiki/p-336352.html) — [原文直达](http://cai.tvxwxq.cn/p-151762-E59586E59CBAE79A84E99D9EE98197E7BE8EE9A39FE69C89E5A49AE5B091E698AFE79C9FE79A84E5A48DE588BBE9858DE696B9E79A84.html)
@@ -45,9 +48,6 @@
 - [年度鬼畜热梗拍摄现场是真的吗？揭秘梗圈拍摄真相与常见误区](https://866zx.github.io/classic-recipes-wiki/p-336013.html) — [原文直达](http://baike.engfbu.cn/p-151345-E5B9B4E5BAA6E9ACBCE7959CE783ADE6A297E68B8DE69184E78EB0E59CBAE698AFE79C9FE79A84E59097.html)
 - [年度鬼畜热梗拍摄现场视频：从萌芽到巅峰的完整生存指南](https://866zx.github.io/classic-recipes-wiki/p-335917.html) — [原文直达](http://baike.daomiu.cn/p-151344-E5B9B4E5BAA6E9ACBCE7959CE783ADE6A297E68B8DE69184E78EB0E59CBAE8A786E9A291.html)
 - [假如春晚小品全是网络热梗：从‘相声圈’到‘梗圈’的文化撞车](https://866zx.github.io/classic-recipes-wiki/p-334843.html) — [原文直达](http://baike.srxdl.cn/p-150348-E58187E5A682E698A5E6999AE5B08FE59381E585A8E698AFE7BD91E7BB9CE783ADE6A297E4BB80E4B988E6A297E5958A.html)
-- [赛博英雄传小说为什么能让人一口气读完？拆解它的叙事密码](https://866zx.github.io/classic-recipes-wiki/p-341275.html) — [原文直达](https://mdjyjge.cn/p-160252-E8B59BE58D9AE88BB1E99B84E4BCA0E5B08FE8AFB4.html)
-- [老板自学法律硬刚商标碰瓷小说：从被动挨打到反杀维权](https://866zx.github.io/classic-recipes-wiki/p-341822.html) — [原文直达](https://ldijz.cn/p-159922-E88081E69DBFE887AAE5ADA6E6B395E5BE8BE7A1ACE5889AE59586E6A087E7A2B0E793B7E5B08FE8AFB4.html)
-- [把这座岛拆成毛线的小说：从误区到真相的完整解析](https://866zx.github.io/classic-recipes-wiki/p-343090.html) — [原文直达](https://muiplvk.cn/p-161665-E68A8AE8BF99E5BAA7E5B29BE68B86E68890E6AF9BE7BABFE79A84E5B08FE8AFB4.html)
 
 ## 全网合作新站与专题索引
 
