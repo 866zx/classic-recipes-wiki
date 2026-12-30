@@ -1,6 +1,6 @@
 # 正宗家常菜谱步骤与热门小说百科解析库
 
-> 精选零失败家常菜做法配料比例、减脂食谱，以及热门玄幻仙侠小说境界划分与文化科普词条。（自动同步更新于 **2026-12-30**）
+> 精选零失败家常菜做法配料比例、减脂食谱，以及热门玄幻仙侠小说境界划分与文化科普词条。（自动同步更新于 **2026-12-31**）
 
 - 在线网页版直达：**[https://866zx.github.io/classic-recipes-wiki/](https://866zx.github.io/classic-recipes-wiki/)**
 - 最新收录与新站导航：**[https://866zx.github.io/classic-recipes-wiki/latest.html](https://866zx.github.io/classic-recipes-wiki/latest.html)**
@@ -47,7 +47,7 @@
 - [年度鬼畜热梗拍摄现场图片背后：梗与拍摄技术的碰撞与演变](https://866zx.github.io/classic-recipes-wiki/p-337526.html) — [原文直达](http://baike.daomiu.cn/p-151346-E5B9B4E5BAA6E9ACBCE7959CE783ADE6A297E68B8DE69184E78EB0E59CBAE59BBEE78987.html)
 - [年度鬼畜热梗拍摄现场是真的吗？揭秘梗圈拍摄真相与常见误区](https://866zx.github.io/classic-recipes-wiki/p-336013.html) — [原文直达](http://baike.engfbu.cn/p-151345-E5B9B4E5BAA6E9ACBCE7959CE783ADE6A297E68B8DE69184E78EB0E59CBAE698AFE79C9FE79A84E59097.html)
 - [年度鬼畜热梗拍摄现场视频：从萌芽到巅峰的完整生存指南](https://866zx.github.io/classic-recipes-wiki/p-335917.html) — [原文直达](http://baike.daomiu.cn/p-151344-E5B9B4E5BAA6E9ACBCE7959CE783ADE6A297E68B8DE69184E78EB0E59CBAE8A786E9A291.html)
-- [贾冰版烧烤牛肉来了 复刻配方是什么 真实口味与家庭版的深度拆解](https://866zx.github.io/classic-recipes-wiki/p-349735.html) — [原文直达](https://haijunnanke.cn/p-170671-E8B4BEE586B0E78988E783A7E783A4E7899BE88289E69DA5E4BA86E5A48DE588BBE9858DE696B9E698AFE4BB80E4B988.html)
+- [吴磊雪原露营帐篷里吃火锅复刻配方有哪些](https://866zx.github.io/classic-recipes-wiki/p-352621.html) — [原文直达](https://bingleme.cn/p-172947-E590B4E7A38AE99BAAE58E9FE99CB2E890A5E5B890E7AFB7E9878CE59083E781ABE99485E5A48DE588BBE9858DE696B9E69C89E593AAE4BA9B.html)
 
 ## 全网合作新站与专题索引
 
