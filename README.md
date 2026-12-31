@@ -1,6 +1,6 @@
 # 正宗家常菜谱步骤与热门小说百科解析库
 
-> 精选零失败家常菜做法配料比例、减脂食谱，以及热门玄幻仙侠小说境界划分与文化科普词条。（自动同步更新于 **2026-12-31**）
+> 精选零失败家常菜做法配料比例、减脂食谱，以及热门玄幻仙侠小说境界划分与文化科普词条。（自动同步更新于 **2027-01-01**）
 
 - 在线网页版直达：**[https://866zx.github.io/classic-recipes-wiki/](https://866zx.github.io/classic-recipes-wiki/)**
 - 最新收录与新站导航：**[https://866zx.github.io/classic-recipes-wiki/latest.html](https://866zx.github.io/classic-recipes-wiki/latest.html)**
@@ -29,10 +29,13 @@
 - [家用宽带 80 / 443 / 8080 端口为什么被运营商封禁及合规替代方案](https://866zx.github.io/classic-recipes-wiki/ref-331247.html) — [原文直达](https://ewfwhxh.cn/ref-lf-tel-nas-ddns-port.html)
 - [成年人/儿童预防接种记录手机查询与《接种证》补办指南（入学查验）](https://866zx.github.io/classic-recipes-wiki/ref-331129.html) — [原文直达](https://jstzzh.cn/ref-lf-gov-id-vaccine-record.html)
 - [雨伞发霉怎么清洗：区分伞布材质与霉斑成因](https://866zx.github.io/classic-recipes-wiki/p-337832.html) — [原文直达](https://hnhkpa.cn/p-52408-f0-E99BA8E4BC9EE58F91E99C89E6808EE4B988E6B885E6B497.html)
+- [王铮亮用旅人唱尽韩立修仙路：视频真实内容与创作背景深度解析](https://866zx.github.io/classic-recipes-wiki/p-356251.html) — [原文直达](https://jstzzh.cn/p-177932-E78E8BE993AEE4BAAEE794A8E69785E4BABAE594B1E5B0BDE99FA9E7AB8BE4BFAEE4BB99E8B7AFE8A786E9A291.html)
+- [王铮亮用旅人唱尽韩立修仙路的歌：音乐与修仙的跨界碰撞与误区解析](https://866zx.github.io/classic-recipes-wiki/p-356249.html) — [原文直达](https://ehmiil.com/p-177931-E78E8BE993AEE4BAAEE794A8E69785E4BABAE594B1E5B0BDE99FA9E7AB8BE4BFAEE4BB99E8B7AFE79A84E6AD8C.html)
 - [《做题王被困在那年夏天的小说》：阅读体验与内容真实复盘](https://866zx.github.io/classic-recipes-wiki/p-342296.html) — [原文直达](https://eabgnbzu.cn/p-160977-E5819AE9A298E78E8BE8A2ABE59BB0E59CA8E982A3E5B9B4E5A48FE5A4A9E79A84E5B08FE8AFB4.html)
 - [AI攻破L猜想的「上位成果」小说到底在写什么？](https://866zx.github.io/classic-recipes-wiki/p-341483.html) — [原文直达](https://kxbheof.cn/p-160289-aiE694BBE7A0B4E7BB88E69E81lE78C9CE683B3E79A84E4B88AE4BD8DE68890E69E9CE5B08FE8AFB4.html)
 - [龙场悟道是什么梗？揭开其背后的真实渊源与流行逻辑](https://866zx.github.io/classic-recipes-wiki/p-338145.html) — [原文直达](https://shwxgzx.cn/p-156522-E9BE99E59CBAE6829FE98193E698AFE4BB80E4B988E6A297E6848FE6809D.html)
 - [龙场悟道是什么梗 什么梗出自哪里 王阳明心学真相](https://866zx.github.io/classic-recipes-wiki/p-338144.html) — [原文直达](https://xzwsyin.cn/p-156523-E9BE99E59CBAE6829FE98193E698AFE4BB80E4B988E6A297E4BB80E4B988E6A297E587BAE887AAE593AAE9878C.html)
+- [于谦入坑历史同人 什么梗啊？老粉揭秘相声圈跨界现象](https://866zx.github.io/classic-recipes-wiki/p-355601.html) — [原文直达](https://vhgood.cn/p-176980-E4BA8EE8B0A6E585A5E59D91E58E86E58FB2E5908CE4BABAE4BB80E4B988E6A297E5958A.html)
 - [所以我伤悲是什么梗的歌：原曲《悬溺》与短视频二创的真相](https://866zx.github.io/classic-recipes-wiki/p-346095.html) — [原文直达](https://muiplvk.cn/p-166507-E68980E4BBA5E68891E4BCA4E682B2E698AFE4BB80E4B988E6A297E79A84E6AD8C.html)
 - [所以我伤悲是什么梗？这梗背后的真实出处与误区大盘点](https://866zx.github.io/classic-recipes-wiki/p-345952.html) — [原文直达](https://onyfxpm.cn/p-166508-E68980E4BBA5E68891E4BCA4E682B2E698AFE4BB80E4B988E6A297E4BB80E4B988E6A297.html)
 - [所以我伤悲是什么梗出处：源自《喜羊羊与灰太狼》的经典台词解析](https://866zx.github.io/classic-recipes-wiki/p-345951.html) — [原文直达](https://onyfxpm.cn/p-166506-E68980E4BBA5E68891E4BCA4E682B2E698AFE4BB80E4B988E6A297E587BAE5A484.html)
@@ -45,9 +48,6 @@
 - [春晚小品全是网络热梗：完整版剧本大全与创作避坑指南](https://866zx.github.io/classic-recipes-wiki/p-335949.html) — [原文直达](http://baike.engfbu.cn/p-151341-E58187E5A682E698A5E6999AE5B08FE59381E585A8E698AFE7BD91E7BB9CE783ADE6A297E5AE8CE695B4E78988.html)
 - [假如春晚小品全是网络热梗台词：会变成怎样的文化现象与艺术尴尬](https://866zx.github.io/classic-recipes-wiki/p-335947.html) — [原文直达](http://baike.engfbu.cn/p-151343-E58187E5A682E698A5E6999AE5B08FE59381E585A8E698AFE7BD91E7BB9CE783ADE6A297E58FB0E8AF8D.html)
 - [假如春晚小品全是网络热梗演员：跨界尴尬与尴尬的边界](https://866zx.github.io/classic-recipes-wiki/p-335919.html) — [原文直达](http://baike.daomiu.cn/p-151342-E58187E5A682E698A5E6999AE5B08FE59381E585A8E698AFE7BD91E7BB9CE783ADE6A297E6BC94E59198.html)
-- [年度鬼畜热梗拍摄现场图片背后：梗与拍摄技术的碰撞与演变](https://866zx.github.io/classic-recipes-wiki/p-337526.html) — [原文直达](http://baike.daomiu.cn/p-151346-E5B9B4E5BAA6E9ACBCE7959CE783ADE6A297E68B8DE69184E78EB0E59CBAE59BBEE78987.html)
-- [年度鬼畜热梗拍摄现场是真的吗？揭秘梗圈拍摄真相与常见误区](https://866zx.github.io/classic-recipes-wiki/p-336013.html) — [原文直达](http://baike.engfbu.cn/p-151345-E5B9B4E5BAA6E9ACBCE7959CE783ADE6A297E68B8DE69184E78EB0E59CBAE698AFE79C9FE79A84E59097.html)
-- [年度鬼畜热梗拍摄现场视频：从萌芽到巅峰的完整生存指南](https://866zx.github.io/classic-recipes-wiki/p-335917.html) — [原文直达](http://baike.daomiu.cn/p-151344-E5B9B4E5BAA6E9ACBCE7959CE783ADE6A297E68B8DE69184E78EB0E59CBAE8A786E9A291.html)
 
 ## 全网合作新站与专题索引
 
@@ -64,9 +64,9 @@
 - [颐和园 电影在线观看测评：常见坑盘点（2026实用教程）](https://dwewygo.cn/p-32200-f0-E9A290E5928CE59BADE794B5E5BDB1E59CA8E7BABFE8A782E79C8B.html)
 - [欧美日韩国怎么分：别再按地理硬套【2027核心要点整理】](https://jciertu.cn/p-3413-E6ACA7E7BE8EE697A5E99FA9E59BBD.html)
 - [中文字幕第10页怎么找更快（2027完整百科速查）](https://jciertu.cn/p-6390-E4B8ADE69687E5AD97E5B995E7ACAC10E9A1B5.html)
+- [捷克街头搭讪是什么？逐项看懂边界](https://cusbbdx.cn/p-33066-f1-E68DB7E5858BE8A197E5A4B4E690ADE8AEAA.html)
 - [小明看看值得吗：决策清单](https://npfxkeg.cn/p-65685-f3-E5B08FE6988EE79C8BE79C8B.html)
 - [疯狂亲吻推荐：新手从零开始的温和教程](https://hannikan.cn/p-55203-f4-E796AFE78B82E4BAB2E590BB.html)
-- [捷克街头搭讪是什么？逐项看懂边界](https://cusbbdx.cn/p-33066-f1-E68DB7E5858BE8A197E5A4B4E690ADE8AEAA.html)
 - [麻辣烫汤底秘制配方大全：工业底料vs手工熬制深度对比](http://cai.hpikvi.cn/p-151411-E9BABBE8BEA3E783ABE6B1A4E5BA95E7A798E588B6E9858DE696B9E5A4A7E585A8.html)
 - [中国历史朝代顺序及时间表核心脉络推荐](http://baike.hpikvi.cn/p-107441-f2-E4B8ADE59BBDE58E86E58FB2E69C9DE4BBA3E9A1BAE5BA8FE58F8AE697B6E997B4E8A1A8E68EA8E88D90.html)
 - [20种大厨必备的秘制料汁配方实测与选型指南](http://cai.sxntmg.cn/p-150395-20E7A78DE5A4A7E58EA8E5BF85E5A487E79A84E7A798E588B6E69699E6B181E9858DE696B9.html)
