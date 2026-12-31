@@ -36,6 +36,7 @@
 - [所以我伤悲是什么梗的歌：原曲《悬溺》与短视频二创的真相](https://866zx.github.io/classic-recipes-wiki/p-346095.html) — [原文直达](https://muiplvk.cn/p-166507-E68980E4BBA5E68891E4BCA4E682B2E698AFE4BB80E4B988E6A297E79A84E6AD8C.html)
 - [所以我伤悲是什么梗？这梗背后的真实出处与误区大盘点](https://866zx.github.io/classic-recipes-wiki/p-345952.html) — [原文直达](https://onyfxpm.cn/p-166508-E68980E4BBA5E68891E4BCA4E682B2E698AFE4BB80E4B988E6A297E4BB80E4B988E6A297.html)
 - [所以我伤悲是什么梗出处：源自《喜羊羊与灰太狼》的经典台词解析](https://866zx.github.io/classic-recipes-wiki/p-345951.html) — [原文直达](https://onyfxpm.cn/p-166506-E68980E4BBA5E68891E4BCA4E682B2E698AFE4BB80E4B988E6A297E587BAE5A484.html)
+- [2026年你被哪些热梗刷屏了 什么梗呢](https://866zx.github.io/classic-recipes-wiki/p-355015.html) — [原文直达](https://ldijz.cn/p-176073-2026E5B9B4E4BDA0E8A2ABE593AAE4BA9BE783ADE6A297E588B7E5B18FE4BA86E4BB80E4B988E6A297E591A2.html)
 - [商场的非遗美食有多少是真的 复刻配方大公开](https://866zx.github.io/classic-recipes-wiki/p-336354.html) — [原文直达](http://cai.xezwrm.cn/p-151763-E59586E59CBAE79A84E99D9EE98197E7BE8EE9A39FE69C89E5A49AE5B091E698AFE79C9FE79A84E5A48DE588BBE9858DE696B9E69C89E593AAE4BA9B.html)
 - [商场非遗美食真实性调查：复刻配方背后的食材差异与工艺陷阱](https://866zx.github.io/classic-recipes-wiki/p-336353.html) — [原文直达](http://cai.tvxwxq.cn/p-151764-E59586E59CBAE79A84E99D9EE98197E7BE8EE9A39FE69C89E5A49AE5B091E698AFE79C9FE79A84E5A48DE588BBE9858DE696B9.html)
 - [商场非遗美食真实性复刻配方大盘点](https://866zx.github.io/classic-recipes-wiki/p-336352.html) — [原文直达](http://cai.tvxwxq.cn/p-151762-E59586E59CBAE79A84E99D9EE98197E7BE8EE9A39FE69C89E5A49AE5B091E698AFE79C9FE79A84E5A48DE588BBE9858DE696B9E79A84.html)
@@ -47,7 +48,6 @@
 - [年度鬼畜热梗拍摄现场图片背后：梗与拍摄技术的碰撞与演变](https://866zx.github.io/classic-recipes-wiki/p-337526.html) — [原文直达](http://baike.daomiu.cn/p-151346-E5B9B4E5BAA6E9ACBCE7959CE783ADE6A297E68B8DE69184E78EB0E59CBAE59BBEE78987.html)
 - [年度鬼畜热梗拍摄现场是真的吗？揭秘梗圈拍摄真相与常见误区](https://866zx.github.io/classic-recipes-wiki/p-336013.html) — [原文直达](http://baike.engfbu.cn/p-151345-E5B9B4E5BAA6E9ACBCE7959CE783ADE6A297E68B8DE69184E78EB0E59CBAE698AFE79C9FE79A84E59097.html)
 - [年度鬼畜热梗拍摄现场视频：从萌芽到巅峰的完整生存指南](https://866zx.github.io/classic-recipes-wiki/p-335917.html) — [原文直达](http://baike.daomiu.cn/p-151344-E5B9B4E5BAA6E9ACBCE7959CE783ADE6A297E68B8DE69184E78EB0E59CBAE8A786E9A291.html)
-- [吴磊雪原露营帐篷里吃火锅复刻配方有哪些](https://866zx.github.io/classic-recipes-wiki/p-352621.html) — [原文直达](https://bingleme.cn/p-172947-E590B4E7A38AE99BAAE58E9FE99CB2E890A5E5B890E7AFB7E9878CE59083E781ABE99485E5A48DE588BBE9858DE696B9E69C89E593AAE4BA9B.html)
 
 ## 全网合作新站与专题索引
 
@@ -64,8 +64,8 @@
 - [颐和园 电影在线观看测评：常见坑盘点（2026实用教程）](https://dwewygo.cn/p-32200-f0-E9A290E5928CE59BADE794B5E5BDB1E59CA8E7BABFE8A782E79C8B.html)
 - [欧美日韩国怎么分：别再按地理硬套【2027核心要点整理】](https://jciertu.cn/p-3413-E6ACA7E7BE8EE697A5E99FA9E59BBD.html)
 - [中文字幕第10页怎么找更快（2027完整百科速查）](https://jciertu.cn/p-6390-E4B8ADE69687E5AD97E5B995E7ACAC10E9A1B5.html)
-- [疯狂亲吻推荐：新手从零开始的温和教程](https://hannikan.cn/p-55203-f4-E796AFE78B82E4BAB2E590BB.html)
 - [小明看看值得吗：决策清单](https://npfxkeg.cn/p-65685-f3-E5B08FE6988EE79C8BE79C8B.html)
+- [疯狂亲吻推荐：新手从零开始的温和教程](https://hannikan.cn/p-55203-f4-E796AFE78B82E4BAB2E590BB.html)
 - [捷克街头搭讪是什么？逐项看懂边界](https://cusbbdx.cn/p-33066-f1-E68DB7E5858BE8A197E5A4B4E690ADE8AEAA.html)
 - [麻辣烫汤底秘制配方大全：工业底料vs手工熬制深度对比](http://cai.hpikvi.cn/p-151411-E9BABBE8BEA3E783ABE6B1A4E5BA95E7A798E588B6E9858DE696B9E5A4A7E585A8.html)
 - [中国历史朝代顺序及时间表核心脉络推荐](http://baike.hpikvi.cn/p-107441-f2-E4B8ADE59BBDE58E86E58FB2E69C9DE4BBA3E9A1BAE5BA8FE58F8AE697B6E997B4E8A1A8E68EA8E88D90.html)
