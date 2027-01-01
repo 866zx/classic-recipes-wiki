@@ -1,6 +1,6 @@
 # 正宗家常菜谱步骤与热门小说百科解析库
 
-> 精选零失败家常菜做法配料比例、减脂食谱，以及热门玄幻仙侠小说境界划分与文化科普词条。（自动同步更新于 **2027-01-01**）
+> 精选零失败家常菜做法配料比例、减脂食谱，以及热门玄幻仙侠小说境界划分与文化科普词条。（自动同步更新于 **2027-01-02**）
 
 - 在线网页版直达：**[https://866zx.github.io/classic-recipes-wiki/](https://866zx.github.io/classic-recipes-wiki/)**
 - 最新收录与新站导航：**[https://866zx.github.io/classic-recipes-wiki/latest.html](https://866zx.github.io/classic-recipes-wiki/latest.html)**
@@ -67,18 +67,18 @@
 - [捷克街头搭讪是什么？逐项看懂边界](https://cusbbdx.cn/p-33066-f1-E68DB7E5858BE8A197E5A4B4E690ADE8AEAA.html)
 - [中文字幕第10页怎么找更快（2027完整百科速查）](https://jciertu.cn/p-6390-E4B8ADE69687E5AD97E5B995E7ACAC10E9A1B5.html)
 - [疯狂亲吻推荐：新手从零开始的温和教程](https://hannikan.cn/p-55203-f4-E796AFE78B82E4BAB2E590BB.html)
-- [麻辣烫汤底秘制配方大全：工业底料vs手工熬制深度对比](http://cai.hpikvi.cn/p-151411-E9BABBE8BEA3E783ABE6B1A4E5BA95E7A798E588B6E9858DE696B9E5A4A7E585A8.html)
-- [中国历史朝代顺序及时间表核心脉络推荐](http://baike.hpikvi.cn/p-107441-f2-E4B8ADE59BBDE58E86E58FB2E69C9DE4BBA3E9A1BAE5BA8FE58F8AE697B6E997B4E8A1A8E68EA8E88D90.html)
-- [20种大厨必备的秘制料汁配方实测与选型指南](http://cai.sxntmg.cn/p-150395-20E7A78DE5A4A7E58EA8E5BF85E5A487E79A84E7A798E588B6E69699E6B181E9858DE696B9.html)
-- [SXNTMG百科科普专题首页](http://baike.sxntmg.cn/)
-- [蹄花汤的做法：选料与火候的博弈，告别浑浊与老腻](http://cai.ucibwv.cn/p-140314-E8B984E88AB1E6B1A4E79A84E5819AE6B395.html)
-- [凡人修仙传极阴结局怎么选：版本差异与观众偏好深度报告](http://baike.ucibwv.cn/p-108755-f2-E587A1E4BABAE4BFAEE4BB99E4BCA0E69E81E998B4E7BB93E5B180E6808EE4B988E98089.html)
-- [VTVVKD家常食谱专题首页](http://cai.vtvvkd.cn/)
-- [《一念永恒》修为境界全解：从气血到大成的真实等级划分与避坑经验](http://baike.vtvvkd.cn/p-150696-E4B880E5BFB5E6B0B8E68192E4BFAEE4B8BAE5A283E7958CE58892E58886.html)
-- [麻辣烫汤底秘制配方大全：工业级底料与家庭自制的实质区别](http://cai.xezwrm.cn/p-151066-E9BABBE8BEA3E783ABE6B1A4E5BA95E7A798E588B6E9858DE696B9E5A4A7E585A8.html)
-- [遮天境界划分仙台境发展脉络与最新整理：时间线与阶段变化](http://baike.xezwrm.cn/p-92020-f2-E981AEE5A4A9E5A283E7958CE58892E58886E4BB99E58FB0E5A283E5AE9EE794A8E68A80E5B7A7.html)
-- [JQVPRE家常食谱专题首页](http://cai.jqvpre.cn/)
-- [太荒吞天诀 结局是核心亮点与细节深度解析](http://baike.jqvpre.cn/p-92305-f2-E5A4AAE88D92E5909EE5A4A9E8AF80E7BB93E5B180E698AFE8AFA6E7BB86E8A7A3E69E90.html)
-- [EDATYU家常食谱专题首页](http://cai.edatyu.cn/)
-- [为什么说《原耽小说》是网文圈的‘隐形高危行业’：资深用户避坑全记录](http://baike.edatyu.cn/p-136481-E58E9FE880BDE5B08FE8AFB4.html)
+- [霍桑效应心理学原理解析全文：从实验误区到管理真相的深度剖析](https://qqcqb.cn/p-179331-E99C8DE6A191E69588E5BA94E5BF83E79086E5ADA6E58E9FE79086E8A7A3E69E90E585A8E69687.html)
+- [《武动乾坤》境界划分：从凡人到斗帝的完整体系解析](https://qqcqb.cn/p-179341-E6ADA6E58AA8E4B9BEE59DA4E5A283E7958CE58892E58886.html)
+- [《暧昧期每天聊天却不约见面小说》：从阅读体验到现实情感的深度解析](https://qqcqb.cn/p-180982-E69AA7E698A7E69C9FE6AF8FE5A4A9E8818AE5A4A9E58DB4E4B88DE7BAA6E8A781E99DA2E5B08FE8AFB4.html)
+- [丝绸之路历史由来百科大全：从汉武开疆到现代带路](https://qqcqb.cn/p-180791-E4B89DE7BBB8E4B98BE8B7AFE58E86E58FB2E794B1E69DA5E799BEE7A791E5A4A7E585A8.html)
+- [《罗密欧与朱丽叶效应》科普视频：核心机制与避坑指南](https://qqcqb.cn/p-181317-E7BD97E5AF86E6ACA7E4B88EE69CB1E4B8BDE58FB6E69588E5BA94E7A791E699AEE8A786E9A291.html)
+- [吊桥效应与真正吸引力：原理、误区与判断标准](https://qqcqb.cn/p-180713-E5908AE6A1A5E69588E5BA94E5928CE79C9FE6ADA3E79A84E590B8E5BC95E58A9B.html)
+- [酱牛肉怎么卤不散切得薄教程：卤汁浓缩与刀工技巧双重解析](https://dwewygo.cn/p-181338-E985B1E7899BE88289E6808EE4B988E58DA4E4B88DE695A3E58887E5BE97E89684E69599E7A88B.html)
+- [江团鱼的做法：选料火候双抓手，鲜嫩酥香不掉渣](https://npfxkeg.cn/p-180579-E6B19FE59BA2E9B1BCE79A84E5819AE6B395.html)
+- [牛排的做法：从选肉到成品的温度控制全流程](https://npfxkeg.cn/p-173521-E7899BE68E92E79A84E5819AE6B395.html)
+- [幻变精灵之蛋糕甜心：手工奶油蛋糕的精致还原与避坑指南](https://npfxkeg.cn/p-142114-E5B9BBE58F98E7B2BEE781B5E4B98BE89B8BE7B395E7949CE5BF83.html)
+- [芸豆的家常做法：新手避坑指南与红烧/卤煮双法对比](https://npfxkeg.cn/p-175453-E88AB8E8B186E79A84E5AEB6E5B8B8E5819AE6B395.html)
+- [16种人格类型百度百科：MBTI测评体系的完整图谱与常见误区](https://bolyoks.cn/p-181336-16E7A78DE4BABAE6A0BCE7B1BBE59E8BE799BEE5BAA6E799BEE7A791.html)
+- [《调味的房子》：这部2018年国产剧的烹饪美学与真实生活质感](https://qruxdrr.cn/p-180885-E8B083E591B3E79A84E688BFE5AD90.html)
+- [自动炒菜锅真实测评：三大主流型号参数差异与挑选避坑指南](https://qruxdrr.cn/p-180886-E887AAE58AA8E78292E88F9CE99485.html)
 
